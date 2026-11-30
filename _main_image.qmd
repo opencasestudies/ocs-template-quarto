@@ -7,3 +7,4 @@ See image here for example: https://www.opencasestudies.org/ocs-bp-school-shooti
 
 ![](img/mainplot.png){fig-alt="Map showing amount of pollution across the US localized to monitors." width=800 .lightbox}
 :::
+
