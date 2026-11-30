@@ -1,4 +1,6 @@
 -- expandable_boxes.lua
+
+-- define the available box types, each with a title and icon 
 local box_info = {
   ["troubleshooting"] = {
     icon = "assets/box_images/wrench.png",
@@ -22,23 +24,31 @@ local box_info = {
 
 }
 
+-- pandoc div filter, called for each div in the document 
+-- checks if a div is one of the expandable boxes, and if so transforms it 
+-- into an expandable HTML box 
 function Div(el)
 
+  -- check if the div is one of the expandable boxes 
   for class_name, info in pairs(box_info) do
 
     if el.classes:includes(class_name) then
 
+      -- create a table for new elements 
       local blocks = {}
-
+  
+      -- checks if expandable box should be open by default 
       local is_open = el.classes:includes("open")
 
       local details_tag
       
+      -- set box to be open
       if is_open then
         details_tag = string.format(
           '<details class="%s expandable-box" open>',
           class_name
         )
+      -- set box to be closed
       else
         details_tag = string.format(
           '<details class="%s expandable-box">',
@@ -46,6 +56,7 @@ function Div(el)
         )
       end
       
+      -- insert <details> tag into document 
       table.insert(
         blocks,
         pandoc.RawBlock(
@@ -54,6 +65,7 @@ function Div(el)
         )
       )
 
+      -- add clickable header with title and icon
       table.insert(
         blocks,
         pandoc.RawBlock(
@@ -66,6 +78,7 @@ function Div(el)
         )
       )
 
+      -- add element for box content
       table.insert(
         blocks,
         pandoc.RawBlock(
@@ -78,6 +91,7 @@ function Div(el)
         table.insert(blocks, block)
       end
       
+      -- close content and expandable box
       table.insert(
         blocks,
         pandoc.RawBlock(
@@ -94,8 +108,10 @@ function Div(el)
         )
       )
       
+      -- add AI use disclaimer to AI box 
       if class_name == "ai-considerations" then
 
+        -- AI use disclaimer
         local md = [[
 **AI Use Disclaimer:**
 
@@ -123,11 +139,14 @@ function Div(el)
       
         local disclaimer_blocks = pandoc.read(md).blocks
       
+        -- create div with disclaimer as a column-margin
+        -- use ai-disclaimer class for styling
         local margin = pandoc.Div(
           disclaimer_blocks,
           pandoc.Attr("", {"column-margin", "ai-disclaimer"})
         )
       
+        -- add disclaimer after the AI box
         table.insert(blocks, margin)
       
       end
