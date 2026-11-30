@@ -164,13 +164,8 @@ Some questions will have answers that can be clicked-to-expand to evaluate your 
 :::::
 ::::
 
-::::{.reproducibility_box}
-:::::{.reproducibility_box_header}
-Reproducibility considerations
-:::::
-:::::{.inner_block}
+::::{.reproducibility}
 Reproducibility boxes will highlight specific reproducibility guidelines or best practices as they come up within the case study.
-:::::
 ::::
 
 ::::{.decision-point}
@@ -185,7 +180,7 @@ Troubleshooting boxes can be expanded to describe a common problem that may occu
 
 ::::
 
-:::{.ai-considerations}
+::::{.ai-considerations .no-disclaimer}
 
 AI use consideration boxes will note when AI can be used for a specific task (or cases in which AI should only be used with caution).
 
@@ -202,36 +197,12 @@ Suggested prompts to be copied and pasted will be provided here.
 <u>Validation:</u>
 Additional guidance to check or validate the AI response will be provided here. 
 
-:::
+::::
 
 </details>
 
 While these case studies follow similar formats and include the same sections and components, they each have some unique elements. This case study... *Describe what is unique about this case study, or remove this paragraph!*
 
-:::
-
-:::{.ai_box}
-::::{.ai_box_header}
-AI use considerations
-::::
-::::{.inner_block}
-
-AI use consideration boxes will note when AI can be used for a specific task (or cases in which AI should only be used with caution).
-
-<u>Context:</u>
-
-Context for the specific AI use will be provided here.
-
-<u>Suggested Prompt:</u>
-
-```{ .default .code-overflow-wrap }
-Suggested prompts to be copied and pasted will be provided here. 
-```
-
-<u>Validation:</u>
-Additional guidance to check or validate the AI response will be provided here. 
-
-::::
 :::
 
 <!--
