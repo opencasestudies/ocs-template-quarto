@@ -11,4 +11,4 @@ ottrpal::include_slide("https://docs.google.com/presentation/d/1dVlbb-CMqwnDu76b
 ```
 :::
 
-<br> <!-- this adds an empty space after the image -->
+  
