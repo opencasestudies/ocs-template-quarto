@@ -53,13 +53,6 @@ h1, h2, h3, h4, .anchored, .anchorjs-link {
  
 }
 
-outline .anchor {
-    display: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    width: 0 !important;
-}
-
 .outline img {
     display: block;
     /* Forces smaller images to stretch and larger images to shrink */
