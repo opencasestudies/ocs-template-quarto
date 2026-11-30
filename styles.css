@@ -362,6 +362,7 @@ details.expandable-box {
 details.expandable-box summary {
   font-weight: bold;
   cursor: pointer;
+  color: black;
 }
 
 details.expandable-box[open] summary {
@@ -388,19 +389,11 @@ details.troubleshooting {
   border-left: 5px solid #b5a8d6;
 }
 
-details.troubleshooting summary {
-  color: black;
-}
-
 /* Decision Point */
 
 details.decision-point {
   background: #bdeffc;
   border-left: 5px solid #bdeffc;
-}
-
-details.decision-point summary {
-  color: black;
 }
 
 /* AI use considertaions */
@@ -410,17 +403,9 @@ details.ai-considerations {
   border-left: 5px solid #f08f9c;
 }
 
-details.ai-considerations summary {
-  color: black;
-}
-
 /* Reproducibility */
 
 details.reproducibility {
   background: #D6DCE5;
   border-left: 5px solid #D6DCE5;
-}
-
-details.reproducibility summary {
-  color: black;
 }
