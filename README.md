@@ -38,6 +38,7 @@ The rest of these files will largely not need updated though a brief description
 * `assets/auto-add-ai-disclaimer.lua` -- This is a lua filter that during rendering automatically adds an AI use disclaimer (defined within the lua filter) as a column margin note next to AI boxes (the element `.ai_box` element defined `styles.css`).
 * `assets/expandable-boxes.lua` -- This is a lua filter that converts custom Quarto divs into styled expandable HTML boxes and optionally adds an AI use disclaimer as a column margin note next to the `ai-considerations` box. 
 * `assets/ai-disclaimer-sync.js` -- Shows or hides the AI use disclaimer based on whether the associated `ai-considerations` box is open or closed.
+* `assets/img-hovertext.html` -- Duplicates alt text for images as hover text.
 * `_brand.yml` -- Logo and favicon definition.
 * `config_automation.yml`	-- Configurations for the OTTR Template automations. Update this file to toggle spelling or url check as well as minimum errors allowed for those checks or to update the docker image.
 
