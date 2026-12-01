@@ -109,7 +109,8 @@ function Div(el)
       )
       
       -- add AI use disclaimer to AI box 
-      if class_name == "ai-considerations" then
+      if class_name == "ai-considerations" and
+        not el.classes:includes("no-disclaimer") then
 
         -- AI use disclaimer
         local md = [[
