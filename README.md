@@ -35,9 +35,9 @@ The rest of these files will largely not need updated though a brief description
 * `_bibliography.qmd` -- Automatically adds the references that are included in `resources/references.bib` and referenced within the content `.qmd` files.
 * `_glossary_table.qmd` -- Automatically builds the glossary table for **all** terms that are included in the `glossary.yml` file whether they are defined with the `{{< glossary term >}}` syntax within the content or not.
 * `styles.css` -- Defines HTML elements. This includes the style of the general website, the main image, custom boxes and expandable boxes, the frontmatter tabs, and `<details>` click-to-expand boxes.
-* `auto-add-ai-disclaimer.lua` -- This is a lua filter that during rendering automatically adds an AI use disclaimer (defined within the lua filter) as a column margin note next to AI boxes (the element `.ai_box` element defined `styles.css`).
-* `expandable-boxes.lua` -- This is a lua filter that converts custom Quarto divs into styled expandable HTML boxes and optionally adds an AI use disclaimer as a column margin note next to the `ai-considerations` box. 
-* `ai-disclaimer-sync.js` -- Shows or hides the AI use disclaimer based on whether the associated `ai-considerations` box is open or closed.
+* `assets/auto-add-ai-disclaimer.lua` -- This is a lua filter that during rendering automatically adds an AI use disclaimer (defined within the lua filter) as a column margin note next to AI boxes (the element `.ai_box` element defined `styles.css`).
+* `assets/expandable-boxes.lua` -- This is a lua filter that converts custom Quarto divs into styled expandable HTML boxes and optionally adds an AI use disclaimer as a column margin note next to the `ai-considerations` box. 
+* `assets/ai-disclaimer-sync.js` -- Shows or hides the AI use disclaimer based on whether the associated `ai-considerations` box is open or closed.
 * `_brand.yml` -- Logo and favicon definition.
 * `config_automation.yml`	-- Configurations for the OTTR Template automations. Update this file to toggle spelling or url check as well as minimum errors allowed for those checks or to update the docker image.
 
