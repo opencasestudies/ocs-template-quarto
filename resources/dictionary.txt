@@ -45,6 +45,7 @@ reproducibility
 Reproducibility
 Rmd
 RStudio
+sessioninfo
 shortcode
 subdir
 tabset
