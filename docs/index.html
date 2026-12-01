@@ -266,16 +266,27 @@ gtag('config', 'G-5R5B1JFCGE', { 'anonymize_ip': true});
   For documentation on quarto syntax possibilities, use https://quarto.org/docs/authoring/markdown-basics.html.
   Examples in the documentation range from including images and videos to including margin notes, annotating code, and linking within a document.
 -->
-<section id="section" class="level4 outline">
-<h4 class="outline anchored" data-anchor-id="section"></h4>
 <!--
-Replace the `img/mainplot.png` image with the appropriate case study image or consider using ottrpal::include_slide() with a publicly viewable slide deck as needed.
-See image here for example: https://www.opencasestudies.org/ocs-bp-school-shootings-dashboard/
+Replace the image with the appropriate case study slide image with a publicly viewable slide deck.
+See slidedeck here for example: https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f9c5fef626_0_3&pli=1#slide=id.g3f9c5fef626_0_3
+See image here for example: https://www.opencasestudies.org/ocs-bio-version-control/
 -->
-<p><a href="img/mainplot.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="img/mainplot.png" class="img-fluid" alt="Map showing amount of pollution across the US localized to monitors." width="800"></a></p>
-</section>
-<section id="section-1" class="level4">
-<h4 class="anchored" data-anchor-id="section-1"></h4>
+<div class="outline">
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="index_files/figure-html//1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0_p.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="index_files/figure-html//1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0_p.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Version control can help you keep track of changes over time, simplifying collaboration and letting you easily return to a previous version." width="480"></a></p>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<!--
+please keep the following \ for a line break between the image and disclaimers
+-->
+<p><br>
+</p>
 <!--
 The disclaimer block, license block, and funding info generally will not need updated
 
@@ -402,7 +413,6 @@ Include bioOCSdata package information once ready/applicable
 </div>
 </div>
 </div>
-</section>
 <section id="prerequisites" class="level2">
 <h2 class="anchored" data-anchor-id="prerequisites">Prerequisites</h2>
 <div class="prereq_box">
@@ -444,7 +454,7 @@ Images or videos may be helpful so this includes an example of including an imag
 <p><a href="img/motivation_map_of_monitors.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="img/motivation_map_of_monitors.jpg" class="img-fluid" alt="Map showing location of air pollution monitors across the US." width="800"></a></p>
 <p>In these background citations, you may want to reference information like <a href="https://doi.org/10.1093/comjnl/27.2.97">knuth, 1984</a> <span class="citation" data-cites="knuth84">(<a href="#ref-knuth84" role="doc-biblioref">Knuth 1984</a>)</span>. These will automatically be added into the References subsection of the Additional Information section near the end of the case study. It is good to also add a direct link the the reference where appropriate. See the <code>references.bib</code> file for where <code>@knuth84</code> came from. Tools like Zotero can help you get the bib version of the citation and some journals will help you copy paste it more readily.</p>
 <p>If we do not reference the motivating references in this section, they <strong>will not</strong> appear in the references box at the end of the section <span class="citation" data-cites="Wright_etal_2024 Savonen_etal_2023">(<a href="#ref-Wright_etal_2024" role="doc-biblioref">Wright et al. 2024</a>; <a href="#ref-Savonen_etal_2023" role="doc-biblioref">Savonen et al. 2023</a>)</span></p>
-<p>This template also utilizes a <a href="https://github.com/debruine/quarto-glossary">quarto extension</a> to enable some glossary functionality. <button class="glossary"><span class="def">Definition of Term 1</span>Term 1</button> is an example where if you click and hold “Term 1”, the definition stored in <code>glossary.yml</code> for “Term 1” will be displayed. The shortcode used within the text that is rendered automatically by the extension is {{&lt; glossary “Term 1” &gt;}}. Similarly {{&lt; glossary Term2 &gt;}} will unlock the same functionality for <code>Term2</code> also stored in <code>glossary.yml</code>: <button class="glossary"><span class="def">Definition of Term 2</span>Term2</button>. Adding terms to <code>glossary.yml</code> uses the following pattern. Note the two spaces at the beginning of each definition line.</p>
+<p>This template also utilizes a <a href="https://github.com/debruine/quarto-glossary">quarto extension</a> to enable some glossary functionality. <button class="glossary"><span class="def"></span>Term 1</button> is an example where if you click and hold “Term 1”, the definition stored in <code>glossary.yml</code> for “Term 1” will be displayed. The shortcode used within the text that is rendered automatically by the extension is {{&lt; glossary “Term 1” &gt;}}. Similarly {{&lt; glossary Term2 &gt;}} will unlock the same functionality for <code>Term2</code> also stored in <code>glossary.yml</code>: <button class="glossary"><span class="def">Definition of Term 2</span>Term2</button>. Adding terms to <code>glossary.yml</code> uses the following pattern. Note the two spaces at the beginning of each definition line.</p>
 <div class="code-with-filename">
 <div class="code-with-filename-file">
 <pre><strong>glossary.yml</strong></pre>
@@ -1239,46 +1249,58 @@ Knuth, Donald E. 1984. <span>“Literate Programming.”</span> <em>Comput. J.</
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       Etc/UTC
- date     2026-11-20
+ date     2026-12-01
  pandoc   3.1.1 @ /usr/local/bin/ (via rmarkdown)
 
 ─ Packages ───────────────────────────────────────────────────────────────────
  package     * version date (UTC) lib source
+ askpass       1.2.0   2023-09-03 [1] RSPM (R 4.3.0)
  bit           4.0.5   2022-11-15 [1] RSPM (R 4.3.0)
  bit64         4.0.5   2020-08-30 [1] RSPM (R 4.3.0)
  cachem        1.0.8   2023-05-01 [1] RSPM (R 4.3.0)
+ chromote      0.3.1   2024-08-30 [1] CRAN (R 4.3.2)
  cli           3.6.2   2023-12-11 [1] RSPM (R 4.3.0)
  crayon        1.5.2   2022-09-29 [1] RSPM (R 4.3.0)
+ curl          5.2.0   2023-12-08 [1] RSPM (R 4.3.0)
  devtools      2.4.5   2022-10-11 [1] RSPM (R 4.3.0)
  digest        0.6.34  2024-01-11 [1] RSPM (R 4.3.0)
+ dplyr         1.1.4   2023-11-17 [1] RSPM (R 4.3.0)
  ellipsis      0.3.2   2021-04-29 [1] RSPM (R 4.3.0)
  evaluate      0.23    2023-11-01 [1] RSPM (R 4.3.0)
  fansi         1.0.6   2023-12-08 [1] RSPM (R 4.3.0)
  fastmap       1.1.1   2023-02-24 [1] RSPM (R 4.3.0)
  fs            1.6.3   2023-07-20 [1] RSPM (R 4.3.0)
+ generics      0.1.3   2022-07-05 [1] RSPM (R 4.3.0)
  glue          1.7.0   2024-01-09 [1] RSPM (R 4.3.0)
  here        * 1.0.1   2020-12-13 [1] CRAN (R 4.3.2)
  hms           1.1.3   2023-03-21 [1] RSPM (R 4.3.0)
  htmltools     0.5.7   2023-11-03 [1] RSPM (R 4.3.0)
  htmlwidgets   1.6.4   2023-12-06 [1] RSPM (R 4.3.0)
  httpuv        1.6.14  2024-01-26 [1] RSPM (R 4.3.0)
+ httr          1.4.7   2023-08-15 [1] RSPM (R 4.3.0)
+ janitor       2.2.0   2023-02-02 [1] RSPM (R 4.3.0)
  jsonlite      1.8.8   2023-12-04 [1] RSPM (R 4.3.0)
  knitr         1.48    2024-07-07 [1] CRAN (R 4.3.2)
  later         1.3.2   2023-12-06 [1] RSPM (R 4.3.0)
  lattice       0.21-9  2023-10-01 [2] CRAN (R 4.3.2)
  lifecycle     1.0.4   2023-11-07 [1] RSPM (R 4.3.0)
+ lubridate     1.9.3   2023-09-27 [1] RSPM (R 4.3.0)
  magrittr      2.0.3   2022-03-30 [1] RSPM (R 4.3.0)
  Matrix        1.6-1.1 2023-09-18 [2] CRAN (R 4.3.2)
  memoise       2.0.1   2021-11-26 [1] RSPM (R 4.3.0)
  mime          0.12    2021-09-28 [1] RSPM (R 4.3.0)
  miniUI        0.1.1.1 2018-05-18 [1] RSPM (R 4.3.0)
+ openssl       2.1.1   2023-09-25 [1] RSPM (R 4.3.0)
+ ottrpal       1.3.0   2024-10-23 [1] Github (jhudsl/ottrpal@2e19782)
  pillar        1.9.0   2023-03-22 [1] RSPM (R 4.3.0)
  pkgbuild      1.4.3   2023-12-10 [1] RSPM (R 4.3.0)
  pkgconfig     2.0.3   2019-09-22 [1] RSPM (R 4.3.0)
  pkgload       1.3.4   2024-01-16 [1] RSPM (R 4.3.0)
  png           0.1-8   2022-11-29 [1] CRAN (R 4.3.2)
+ processx      3.8.3   2023-12-10 [1] RSPM (R 4.3.0)
  profvis       0.3.8   2023-05-02 [1] RSPM (R 4.3.0)
  promises      1.2.1   2023-08-10 [1] RSPM (R 4.3.0)
+ ps            1.7.6   2024-01-18 [1] RSPM (R 4.3.0)
  purrr         1.0.2   2023-08-10 [1] RSPM (R 4.3.0)
  R6            2.5.1   2021-08-19 [1] RSPM (R 4.3.0)
  rappdirs      0.3.3   2021-01-31 [1] RSPM (R 4.3.0)
@@ -1291,17 +1313,22 @@ Knuth, Donald E. 1984. <span>“Literate Programming.”</span> <em>Comput. J.</
  rprojroot     2.0.4   2023-11-05 [1] CRAN (R 4.3.2)
  sessioninfo   1.2.2   2021-12-06 [1] RSPM (R 4.3.0)
  shiny         1.8.0   2023-11-17 [1] RSPM (R 4.3.0)
+ snakecase     0.11.1  2023-08-27 [1] RSPM (R 4.3.0)
  stringi       1.8.3   2023-12-11 [1] RSPM (R 4.3.0)
  stringr       1.5.1   2023-11-14 [1] RSPM (R 4.3.0)
  tibble        3.2.1   2023-03-20 [1] CRAN (R 4.3.2)
  tidyselect    1.2.0   2022-10-10 [1] RSPM (R 4.3.0)
+ timechange    0.3.0   2024-01-18 [1] RSPM (R 4.3.0)
  tzdb          0.4.0   2023-05-12 [1] RSPM (R 4.3.0)
  urlchecker    1.0.1   2021-11-30 [1] RSPM (R 4.3.0)
  usethis       2.2.3   2024-02-19 [1] RSPM (R 4.3.0)
  utf8          1.2.4   2023-10-22 [1] RSPM (R 4.3.0)
  vctrs         0.6.5   2023-12-01 [1] RSPM (R 4.3.0)
  vroom         1.6.5   2023-12-05 [1] RSPM (R 4.3.0)
+ webshot2      0.1.1   2023-08-11 [1] CRAN (R 4.3.2)
+ websocket     1.4.2   2024-07-22 [1] CRAN (R 4.3.2)
  xfun          0.48    2024-10-03 [1] CRAN (R 4.3.2)
+ xml2          1.3.6   2023-12-04 [1] RSPM (R 4.3.0)
  xtable        1.8-4   2019-04-21 [1] RSPM (R 4.3.0)
  yaml        * 2.3.8   2023-12-11 [1] RSPM (R 4.3.0)
 
@@ -1777,7 +1804,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"descPosition":"bottom","closeEffect":"zoom","openEffect":"zoom","loop":false,"selector":".lightbox"});
+<script>var lightboxQuarto = GLightbox({"selector":".lightbox","loop":false,"openEffect":"zoom","closeEffect":"zoom","descPosition":"bottom"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {
