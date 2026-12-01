@@ -32,13 +32,14 @@ This specific template sets up the style and content template for Biomedical Ope
 
 The rest of these files will largely not need updated though a brief description of what each contains is provided.
 
-* `_bibliography.qmd` -- automatically adds the references that are included in `resources/references.bib` and referenced within the content `.qmd` files.
-* `_glossary_table.qmd` -- automatically builds the glossary table for **all** terms that are included in the `glossary.yml` file whether they are defined with the `{{< glossary term >}}` syntax within the content or not.
-* styles.css -- Defines html elements
-* `expandable-boxes.lua` -- this is a lua filter that converts custom Quarto divs into styled expandable HTML boxes and optionally adds an AI use disclaimer as a column margin note next to the `ai-considerations` box. 
-* `ai-disclaimer-sync.js` -- shows or hides the AI use disclaimer based on whether the associated `ai-considerations` box is open or closed.
-* _brand.yml -- Logo and favicon definition
-* config_automation.yml	-- Configurations for the OTTR Template automations. Update this file to toggle spelling or url check as well as minimum errors allowed for those checks or to update the docker image.
+* `_bibliography.qmd` -- Automatically adds the references that are included in `resources/references.bib` and referenced within the content `.qmd` files.
+* `_glossary_table.qmd` -- Automatically builds the glossary table for **all** terms that are included in the `glossary.yml` file whether they are defined with the `{{< glossary term >}}` syntax within the content or not.
+* `styles.css` -- Defines HTML elements. This includes the style of the general website, the main image, custom boxes and expandable boxes, the frontmatter tabs, and `<details>` click-to-expand boxes.
+* `auto-add-ai-disclaimer.lua` -- This is a lua filter that during rendering automatically adds an AI use disclaimer (defined within the lua filter) as a column margin note next to AI boxes (the element `.ai_box` element defined `styles.css`).
+* `expandable-boxes.lua` -- This is a lua filter that converts custom Quarto divs into styled expandable HTML boxes and optionally adds an AI use disclaimer as a column margin note next to the `ai-considerations` box. 
+* `ai-disclaimer-sync.js` -- Shows or hides the AI use disclaimer based on whether the associated `ai-considerations` box is open or closed.
+* `_brand.yml` -- Logo and favicon definition.
+* `config_automation.yml`	-- Configurations for the OTTR Template automations. Update this file to toggle spelling or url check as well as minimum errors allowed for those checks or to update the docker image.
 
 *To update the docker image*, replace the `rendering-docker-image:` option in `config_automation.yml` to the docker image that has the packages you need.
 * `jhudsl/base_ottr:main` is the default and works for most tidyverse/R needs
@@ -95,19 +96,24 @@ For the overall content of the Open Case Study, each portion of the case study i
 * [ ] _limitations.qmd
 * [ ] _bioethics.qmd
 * [ ] _data_import.qmd
-  * Provides an example of a custom decision point box 
+  * Provides an example of a custom expandable decision point box 
+    * All custom expandable boxes can include `<details>` click-to-expand boxes, tab sets, and code
+    * All custom expandable boxes can be included within `<details>` click-to-expand boxes 
+    * Custom expandable boxes cannot be included within other click-to-expand boxes
 * [ ] _data_exploration.qmd
 * [ ] _data_wrangling.qmd
   * Provides an example of a click-to-expand box
   * Provides an example of including code annotations with Quarto
-  * Provides an example of a custom troubleshooting box 
+  * Provides an example of a custom expandable troubleshooting box 
 * [ ] _data_visualization.qmd
   * Provides an example of a click-to-expand box with basic styling
 * [ ] _data_analysis.qmd
   * Provides an example of using a column margin note with Quarto
   * Provides an example of a custom question opportunity box
-  * Provides an example of a custom AI box
-  * Provides an example of a custom Reproducibility consideration box
+  * Provides an example of a custom expandable AI box
+    * The AI box will include an AI disclaimer that will appear when the box is opened
+    * The AI disclaimer cannot be used within `<details>` click-to-expand boxes, if you need to put an AI box within a click-to-expand box, use `:::{.ai-considerations .no-disclaimer}` to suppress the disclaimer
+  * Provides an example of a custom expandable reproducibility consideration box
 * [ ] _summary.qmd
 * [ ] _suggested_hw.qmd
 * [ ] _additional_info.qmd
