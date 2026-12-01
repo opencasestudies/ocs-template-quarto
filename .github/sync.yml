@@ -1,11 +1,14 @@
 # Candace Savonen Aug 2021
-# Updated Kate Isaac Nov 2025
+# Updated Kate Isaac Nov 2026
 # For info on how to update this file see: https://github.com/marketplace/actions/repo-file-sync-action#%EF%B8%8F-sync-configuration
 
 group:
   - files:
       - source: assets/
         dest: assets/
+        deleteOrphaned: true
+      - source: _extensions/
+        dest: _extensions/
         deleteOrphaned: true
       - source: .github/workflows/delete-preview.yml
         dest: .github/workflows/delete-preview.yml
@@ -19,18 +22,17 @@ group:
         dest: .github/workflows/docker-test.yml
       - source: config_automation.yml
         dest: config_automation.yml
+      - source: _quarto.yml
+        dest: _quarto.yml
       - source: _brand.yml
         dest: _brand.yml
       - source: styles.css
-        dest: styles.css
+        dest: style.css
+      - source: _motivational_refs.qmd
+        dest: _motivational_refs.qmd
+      - source: resources/motivational_refs.bib
+        dest: resources/motivational_refs.bib
   # Repositories to receive changes
     repos: |
-      opencasestudies/ocs-bio-single-cell
-      opencasestudies/ocs-bio-ai-deep-learning
-      opencasestudies/ocs-bio-spatial-transcriptomics
-      opencasestudies/ocs-bio-latent-variable
-      opencasestudies/ocs-bio-temporal
-      opencasestudies/ocs-bio-biocontainers
-      opencasestudies/ocs-bio-version-control
-      opencasestudies/ocs-bio-big-data
+      opencasestudies/ocs-ripples-ancestry
 ###ADD NEW REPO HERE following the format above#
