@@ -48,6 +48,7 @@ format:
     include-in-header:
       text: |
         <script src="ai-disclaimer-sync.js"></script>
+    include-after-body: assets/img-hovertext.html
 
 filters:
   - auto-add-ai-disclaimer.lua
