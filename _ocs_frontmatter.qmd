@@ -14,7 +14,7 @@ as well as any system or server requirements to work with the data
 Disclaimer
 ::::
 ::::{.inner_block}
-The purpose of the [Open Case Studies](https://opencasestudies.github.io){target="_blank"} project is **to demonstrate the use of various data science methods, tools, and software in the context of messy, real-world data**. A given case study does not cover all aspects of the research process, is not claiming to be the most appropriate way to analyze a given data set, and should not be used in the context of making policy decisions without external consultation from scientific experts. In addition, due to size constraints, datasets used within a case study may be subset of the original/full dataset.
+The purpose of the [Open Case Studies](https://opencasestudies.github.io){target="_blank"} project is **to demonstrate the use of various data science methods, tools, and software in the context of messy, real-world data**. A given case study does not cover all aspects of the research process, is not claiming to be the most appropriate way to analyze a given data set, and should not be used in the context of making policy or clinical decisions without external consultation from scientific experts or medical care professionals. In addition, due to size constraints, datasets used within a case study may be a subset of the original/full dataset.
 ::::
 :::
 
@@ -25,7 +25,7 @@ The purpose of the [Open Case Studies](https://opencasestudies.github.io){target
 License information
 ::::
 ::::{.inner_block}
-This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 [(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.en){target="_blank"}  United States License.
+This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 [(CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.en){target="_blank"} United States License unless otherwise noted.
 ::::
 :::
 
@@ -40,11 +40,11 @@ This work is funded through the National Institutes of Health, specifically the 
 ::::
 :::
 
-#### Citation
+#### Cite
 
 {{< include _cite.qmd >}}
 
-#### GitHub Repository 
+#### GitHub  
 
 <!--
 UPDATE: ACCESS Information (github source and data)
@@ -65,6 +65,49 @@ To access the GitHub repository for this case study see here: {LINK}
 <!--
 If the data isn't in the main github repository, be sure to describe and link to the open source location of the data and how to access it
 -->
+
+#### Keywords
+
+:::{.keyword_box}
+::::{.keyword_box_header}
+Keywords
+::::
+::::{.inner_block}
+* **Keyword 1**: Brief description
+* **Keyword 2**: Short definition
+* **Keyword 3**: Quick note 
+* ...
+* **Keyword n**: Small background
+
+<!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
+
+::::
+:::
+
+#### Reviewers
+
+:::{.reviewer_box}
+::::{.reviewer_box_header}
+Case study reviewers
+::::
+::::{.inner_block}
+
+* [Reviewer 1] provided their expert review throughout the development of this case study for the __ topic.
+* [Reviewer 2] provided their expert review in the planning, analysis, and narrative phases of development of this case study for the __ topic.
+* Ethicist [Jodyn Platt] provided their expert review of the ethical considerations of the case study.
+* [Reviewer q] provided their expert review on the educational strategies used throughout this case study.
+
+<!--
+Author information
+-->
+
+[Reviewer 1]: some_url.html
+[Reviewer 2]: some_other_url.html
+[Jodyn Platt]: https://sph.umich.edu/faculty-profiles/platt-jodyn.html 
+[Reviewer q]: final_url.html
+
+::::
+:::
 
 <!--
 Include bioOCSdata package information once ready/applicable
