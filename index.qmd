@@ -56,8 +56,6 @@ The following css code enables the tabset sections to have light yellow by defau
 
 :::
 
-{{< include _packages.qmd >}}
-
 {{< include _context.qmd >}}
 
 {{< include _data_description.qmd >}}
@@ -65,6 +63,8 @@ The following css code enables the tabset sections to have light yellow by defau
 {{< include _limitations.qmd >}}
 
 {{< include _bioethics.qmd >}}
+
+{{< include _packages.qmd >}}
 
 ::: {.content-hidden unless-meta="include-sections.data-import"}
 
