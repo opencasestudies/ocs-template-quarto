@@ -99,7 +99,7 @@ For the overall content of the Open Case Study, each portion of the case study i
   * Provides an example of a custom expandable decision point box 
     * All custom expandable boxes can include `<details>` click-to-expand boxes, tab sets, and code
     * All custom expandable boxes can be included within `<details>` click-to-expand boxes 
-    * Custom expandable boxes cannot be included within other click-to-expand boxes
+    * Custom expandable boxes cannot be included within other custom expandable boxes
 * [ ] _data_exploration.qmd
 * [ ] _data_wrangling.qmd
   * Provides an example of a click-to-expand box
