@@ -129,7 +129,7 @@ Add a list of prerequisites here.
 
 ::: {style="border: 4px solid black; padding: 1em;"}
 
-The purpose of this collection of case studies is to provide experiential guides that demonstrate the full process of a specific type of data analysis (or use of a data science best practice). 
+The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice). 
 
 This case study is modular, which means that you can work through the full case study, or choose sections that focus on the desired skills that you would like to learn and practice. The [learning objective map](add link to objective map here!) can be used to determine which sections of the case study correspond with each learning objective. 
 
@@ -137,7 +137,9 @@ The [continued learning section](add link to continued learning section) at the 
 
 All images have alt text, which can be seen by hovering your mouse over an image for several seconds. 
 
-*Fill in links to objective map and continued learning section above and to decision map within the decision point box below, and then delete this paragraph.*
+<!--
+Fill in links to objective map and continued learning section above and to decision map within the decision point box below, and then delete this paragraph. 
+-->
 
 <details><summary>Click here to learn more about the format of this case study:</summary>
 
@@ -188,7 +190,7 @@ Troubleshooting boxes can be expanded to describe a common problem that may occu
 
 ::::{.ai-considerations .no-disclaimer}
 
-AI use consideration boxes will note when AI can be used for a specific task (or cases in which AI should only be used with caution).
+AI use consideration boxes will make suggestions for AI uses for specific tasks or particular cautions.
 
 <u>Context:</u>
 
@@ -207,7 +209,11 @@ Additional guidance to check or validate the AI response will be provided here.
 
 </details>
 
-While these case studies follow similar formats and include the same sections and components, they each have some unique elements. This case study... *Describe what is unique about this case study, or remove this paragraph!*
+While these case studies follow similar formats and include the same sections and components, they each have some unique elements. 
+
+<!--
+Describe what is unique about this case study, or remove this paragraph!*
+-->
 
 :::
 
