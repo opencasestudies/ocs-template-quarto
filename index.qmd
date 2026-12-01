@@ -42,8 +42,6 @@ include-sections:
 
 :::
 
-{{< include _packages.qmd >}}
-
 {{< include _context.qmd >}}
 
 {{< include _data_description.qmd >}}
@@ -51,6 +49,8 @@ include-sections:
 {{< include _limitations.qmd >}}
 
 {{< include _bioethics.qmd >}}
+
+{{< include _packages.qmd >}}
 
 ::: {.content-hidden unless-meta="include-sections.data-import"}
 
@@ -102,7 +102,8 @@ include-sections:
 ***
 
 ```{r}
-devtools::session_info()
+options(width = 120)
+sessioninfo::session_info()
 ```
 
 {{< include _acknowledgements.qmd >}}

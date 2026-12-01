@@ -22,6 +22,7 @@ Package    | Use
 ---------- |-------------
 [{Package Name}]({Documentation URL}){target="_blank"}      | {Package use}
 [{Package Name}]({Documentation URL}){target="_blank"}      | {Package use}
+[sessioninfo](https://doi.org/10.32614/CRAN.package.sessioninfo) | Provides information about the current R session, including package versions
 
 The first time we use a function, we will use the `::` to indicate which package we are using. Unless we have overlapping function names, this is not necessary, but we will include it here to be informative about where the functions we will use come from.
 
