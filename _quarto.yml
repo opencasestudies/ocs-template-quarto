@@ -45,10 +45,14 @@ format:
     toc: true
     toc-location: left
     license: "CC BY-NC 4.0"
+    include-in-header:
+      text: |
+        <script src="assets/ai-disclaimer-sync.js"></script>
     include-after-body: assets/img-hovertext.html
 
 filters:
-  - auto-add-ai-disclaimer.lua
+  - assets/auto-add-ai-disclaimer.lua
   - multibib
+  - assets/expandable-boxes.lua
 validate-yaml: false
 citeproc: false
