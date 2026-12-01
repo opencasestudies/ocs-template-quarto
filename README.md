@@ -68,8 +68,8 @@ For the overall content of the Open Case Study, each portion of the case study i
   * [ ] Update Case Study Title
   * [ ] Update any header booleans for section inclusion or add additional short code content-hidden sections as necessary
 * [ ] _main_image.qmd
-  * Provides an example of including images with Quarto
-  * [ ] switch out `mainplot.png` within the `img` directory to be the case study main plot.
+  * Provides an example of including images from Google slides
+  * [ ] Switch out the link to the Google slide to be the link to the case study main plot.
 * [ ] _ocs_frontmatter.qmd
   * Provides an example of including images a white tabset section that isn't yellow
 * [ ] _cite.qmd
