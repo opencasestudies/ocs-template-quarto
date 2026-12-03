@@ -24,6 +24,7 @@ end
 return {
   ['time-estimate'] = function(args, kwargs, meta)
     return calculate_reading_time(as_num(meta.wordcount_body_words))
+  end,
   ['words-body'] = function(args, kwargs, meta)
     return as_num(meta.wordcount_body_words, "wordcount_body_words")
   end,
