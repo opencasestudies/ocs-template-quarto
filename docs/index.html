@@ -212,6 +212,7 @@ gtag('config', 'G-5R5B1JFCGE', { 'anonymize_ip': true});
   <ul class="collapse">
   <li><a href="#synopsis" id="toc-synopsis" class="nav-link" data-scroll-target="#synopsis"><strong>Synopsis</strong></a></li>
   <li><a href="#summary-plot" id="toc-summary-plot" class="nav-link" data-scroll-target="#summary-plot"><strong>Summary Plot</strong></a></li>
+  <li><a href="#decision-point-map" id="toc-decision-point-map" class="nav-link" data-scroll-target="#decision-point-map"><strong>Decision Point Map</strong></a></li>
   <li><a href="#main-questions-revisited" id="toc-main-questions-revisited" class="nav-link" data-scroll-target="#main-questions-revisited"><strong>Main Questions Revisited</strong></a></li>
   </ul></li>
   <li><a href="#continued-learning" id="toc-continued-learning" class="nav-link" data-scroll-target="#continued-learning"><strong>Continued Learning</strong></a>
@@ -473,7 +474,7 @@ Click here to learn more about the format of this case study:
 <p>Definition</p>
 </div>
 <div class="inner_block">
-<p>Definition boxes will define key terms for the case study. Other terms that may be unfamiliar will be included in the glossary. These terms will appear in the case study highlighted with purple text, and can be clicked on to see the definition, such as <button class="glossary"><span class="def"></span>Term 1</button>.</p>
+<p>Definition boxes will define key terms for the case study. Other terms that may be unfamiliar will be included in the glossary. These terms will appear in the case study highlighted with purple text, and can be clicked on to see the definition, such as <button class="glossary"><span class="def">Definition of Term 1</span>Term 1</button>.</p>
 </div>
 </div>
 <div class="think_question">
@@ -556,7 +557,7 @@ Images or videos may be helpful so this includes an example of including an imag
 <p><a href="img/motivation_map_of_monitors.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="img/motivation_map_of_monitors.jpg" class="img-fluid" alt="Map showing location of air pollution monitors across the US." width="800"></a></p>
 <p>In these background citations, you may want to reference information like <a href="https://doi.org/10.1093/comjnl/27.2.97">knuth, 1984</a> <span class="citation" data-cites="knuth84">(<a href="#ref-knuth84" role="doc-biblioref">Knuth 1984</a>)</span>. These will automatically be added into the References subsection of the Additional Information section near the end of the case study. It is good to also add a direct link the the reference where appropriate. See the <code>references.bib</code> file for where <code>@knuth84</code> came from. Tools like Zotero can help you get the bib version of the citation and some journals will help you copy paste it more readily.</p>
 <p>If we do not reference the motivating references in this section, they <strong>will not</strong> appear in the references box at the end of the section <span class="citation" data-cites="Wright_etal_2024 Savonen_etal_2023">(<a href="#ref-Wright_etal_2024" role="doc-biblioref">Wright et al. 2024</a>; <a href="#ref-Savonen_etal_2023" role="doc-biblioref">Savonen et al. 2023</a>)</span></p>
-<p>This template also utilizes a <a href="https://github.com/debruine/quarto-glossary">quarto extension</a> to enable some glossary functionality. <button class="glossary"><span class="def"></span>Term 1</button> is an example where if you click and hold “Term 1”, the definition stored in <code>glossary.yml</code> for “Term 1” will be displayed. The shortcode used within the text that is rendered automatically by the extension is {{&lt; glossary “Term 1” &gt;}}. Similarly {{&lt; glossary Term2 &gt;}} will unlock the same functionality for <code>Term2</code> also stored in <code>glossary.yml</code>: <button class="glossary"><span class="def">Definition of Term 2</span>Term2</button>. Adding terms to <code>glossary.yml</code> uses the following pattern. Note the two spaces at the beginning of each definition line.</p>
+<p>This template also utilizes a <a href="https://github.com/debruine/quarto-glossary">quarto extension</a> to enable some glossary functionality. <button class="glossary"><span class="def">Definition of Term 1</span>Term 1</button> is an example where if you click and hold “Term 1”, the definition stored in <code>glossary.yml</code> for “Term 1” will be displayed. The shortcode used within the text that is rendered automatically by the extension is {{&lt; glossary “Term 1” &gt;}}. Similarly {{&lt; glossary Term2 &gt;}} will unlock the same functionality for <code>Term2</code> also stored in <code>glossary.yml</code>: <button class="glossary"><span class="def">Definition of Term 2</span>Term2</button>. Adding terms to <code>glossary.yml</code> uses the following pattern. Note the two spaces at the beginning of each definition line.</p>
 <div class="code-with-filename">
 <div class="code-with-filename-file">
 <pre><strong>glossary.yml</strong></pre>
@@ -1276,6 +1277,14 @@ Connect back to the main questions and what answers the analysis might have
 construct a plot here that summarizes the conclusions found in the data, if applicable
 (connecting to a main question if possible)
 -->
+</section>
+<section id="decision-point-map" class="level2">
+<h2 class="anchored" data-anchor-id="decision-point-map"><strong>Decision Point Map</strong></h2>
+<hr>
+<!--
+Use google slides to make a decision point map (use a separate google slide deck just for this slide). Link the decision points in your decision point map to decision point boxes throughout the case study (see the data import section for an example of a decision point box with a anchor to link to). Download the decision point map as a pdf and add it to the `img` folder, and replace the file path below. Adjust the "height" parameter to fit the size of your decision map. This example is based on the version control decision point map, also see [this example](https://docs.google.com/presentation/d/1VvmzKWBNHWQZW7XkDh1X43Zjhf7eEBMGYr3ac_80sCA/edit?slide=id.p#slide=id.p) from the containers case study with a different format.
+-->
+<embed src="img/template-decision-map.pdf" type="application/pdf" width="100%" height="400px">
 <hr>
 <!--
 Don't adjust the shortcode or the table header in this file, only the markdown table contents
@@ -1976,7 +1985,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"selector":".lightbox","loop":false,"closeEffect":"zoom","descPosition":"bottom","openEffect":"zoom"});
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","selector":".lightbox","descPosition":"bottom","loop":false,"openEffect":"zoom"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {
