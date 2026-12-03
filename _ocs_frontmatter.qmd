@@ -137,7 +137,11 @@ This case study is modular, which means that you can work through the full case 
 
 The [continued learning section](add link to continued learning section) at the end of the case study will provide suggestions to practice the skills learned in the case study and to continue learning. 
 
-All images have alt text, which can be seen by hovering your mouse over an image for several seconds. 
+All images:
+
+* have screen-readable alt text which can also be viewed by hovering over an image for several seconds.
+* can be enlarged by clicking on the image.
+ 
 
 <!--
 Fill in links to objective map and continued learning section above and to decision map within the decision point box below, and then delete this paragraph. 
@@ -192,7 +196,7 @@ Troubleshooting boxes can be expanded to describe a common problem that may occu
 
 ::::{.ai-considerations .no-disclaimer}
 
-AI use consideration boxes will make suggestions for AI uses for specific tasks or particular cautions.
+AI use consideration boxes will make suggestions for specific tasks or particular cautions. Margin notes provide more details. Please carefully review these notes if using AI for your own work.
 
 <u>Context:</u>
 
