@@ -1,3 +1,9 @@
+local wpm = 200
+
+function calculate_reading_time(word_count)
+  local minutes = math.ceil(word_count / wpm)
+  return tostring(minutes)
+end
 
 as_str = function(meta_value, name)
   if (meta_value == nil) then
@@ -16,6 +22,8 @@ as_num = function(meta_value, name)
 end
 
 return {
+  ['time-estimate'] = function(args, kwargs, meta)
+    return calculate_reading_time(as_num(meta.wordcount_body_words))
   ['words-body'] = function(args, kwargs, meta)
     return as_num(meta.wordcount_body_words, "wordcount_body_words")
   end,
