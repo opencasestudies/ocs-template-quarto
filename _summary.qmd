@@ -22,4 +22,17 @@ construct a plot here that summarizes the conclusions found in the data, if appl
 (connecting to a main question if possible)
 -->
 
+## **Decision Point Map**
+***
+
+<!--
+Use google slides to make a decision point map (use a separate google slide deck just for this slide). Link the decision points in your decision point map to decision point boxes throughout the case study (see the data import section for an example of a decision point box with a anchor to link to). Download the decision point map as a pdf and add it to the `img` folder, and replace the file path below. Adjust the "height" parameter to fit the size of your decision map. This example is based on the version control decision point map, also see [this example](https://docs.google.com/presentation/d/1VvmzKWBNHWQZW7XkDh1X43Zjhf7eEBMGYr3ac_80sCA/edit?slide=id.p#slide=id.p) from the containers case study with a different format.
+-->
+
+<embed
+  src="img/template-decision-map.pdf"
+  type="application/pdf"
+  width="100%"
+  height="400px">
+
 ***
