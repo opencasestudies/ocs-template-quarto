@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.33">
+<meta name="generator" content="quarto-1.5.57">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Biomedical Open Case Studies: {Title} – Biomedical Open Case Studies</title>
+<title>Biomedical Open Case Studies: {Fill In Title} – Biomedical Open Case Studies</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -21,9 +21,8 @@ ul.task-list li input[type="checkbox"] {
   vertical-align: middle;
 }
 /* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -34,7 +33,7 @@ div.sourceCode { overflow: auto; }
 }
 @media print {
 pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+pre > code.sourceCode > span { display: inline-block; text-indent: -5em; padding-left: 5em; }
 }
 pre.numberSource code
   { counter-reset: source-line 0; }
@@ -55,7 +54,27 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -65,17 +84,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./img/Bio-OCS_Logo.png" rel="icon" type="image/png">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-ea385d0e468b0dd5ea5bf0780b1290d9.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7d9925ff1e90acabccb481e4335576c6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/quarto-contrib/glossary/glossary.css" rel="stylesheet">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -103,28 +124,47 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-5R5B1JFCGE"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-5R5B1JFCGE', { 'anonymize_ip': true});
+</script>
+<script src="assets/ai-disclaimer-sync.js"></script>
 
 
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating nav-fixed quarto-light">
+<body class="nav-sidebar floating nav-fixed slimcontent">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="./index.html" class="navbar-brand navbar-brand-logo">
-    <img src="./img/Bio-OCS_Logo.png" alt="" class="navbar-logo">
-    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Biomedical Open Case Studies</span>
     </a>
   </div>
-        <div class="quarto-navbar-tools tools-end">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/opencasestudies/ocs-template-quarto"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
 </div>
-          <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
   <nav class="quarto-secondary-nav">
@@ -132,7 +172,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><strong>Biomedical Open Case Studies: {Title}</strong></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><strong>Biomedical Open Case Studies: {Fill In Title}</strong></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -144,20 +184,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
       <a href="https://www.opencasestudies.org/" class="sidebar-logo-link">
-      <img src="./img/Bio-OCS_Logo.png" alt="" class="sidebar-logo py-0 d-lg-inline d-none">
+      <img src="./assets/Bio-OCS_Logo.png" alt="" class="sidebar-logo py-0 d-lg-inline d-none">
       </a>
       </div>
     <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#motivation" id="toc-motivation" class="nav-link active" data-scroll-target="#motivation"><strong>Motivation</strong></a></li>
+  <li><a href="#prerequisites" id="toc-prerequisites" class="nav-link active" data-scroll-target="#prerequisites">Prerequisites</a></li>
+  <li><a href="#how-to-use-this-case-study" id="toc-how-to-use-this-case-study" class="nav-link" data-scroll-target="#how-to-use-this-case-study">How to Use This Case Study</a></li>
+  <li><a href="#motivation" id="toc-motivation" class="nav-link" data-scroll-target="#motivation"><strong>Motivation</strong></a></li>
   <li><a href="#main-question" id="toc-main-question" class="nav-link" data-scroll-target="#main-question"><strong>Main Question</strong></a></li>
-  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives"><strong>Learning Objectives</strong></a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives"><strong>Learning Objectives</strong></a>
+  <ul class="collapse">
+  <li><a href="#objectives-map" id="toc-objectives-map" class="nav-link" data-scroll-target="#objectives-map"><strong>Objectives Map</strong></a></li>
+  </ul></li>
   <li><a href="#context" id="toc-context" class="nav-link" data-scroll-target="#context"><strong>Context</strong></a></li>
   <li><a href="#what-are-the-data" id="toc-what-are-the-data" class="nav-link" data-scroll-target="#what-are-the-data"><strong>What are the data?</strong></a></li>
   <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations"><strong>Limitations</strong></a></li>
   <li><a href="#ethical-considerations" id="toc-ethical-considerations" class="nav-link" data-scroll-target="#ethical-considerations"><strong>Ethical Considerations</strong></a></li>
+  <li><a href="#packages-and-setup" id="toc-packages-and-setup" class="nav-link" data-scroll-target="#packages-and-setup"><strong>Packages and Setup</strong></a></li>
   <li><a href="#data-import" id="toc-data-import" class="nav-link" data-scroll-target="#data-import"><strong>Data Import</strong></a></li>
   <li><a href="#data-wrangling" id="toc-data-wrangling" class="nav-link" data-scroll-target="#data-wrangling"><strong>Data Wrangling</strong></a></li>
   <li><a href="#data-visualization" id="toc-data-visualization" class="nav-link" data-scroll-target="#data-visualization"><strong>Data Visualization</strong></a></li>
@@ -166,11 +212,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul class="collapse">
   <li><a href="#synopsis" id="toc-synopsis" class="nav-link" data-scroll-target="#synopsis"><strong>Synopsis</strong></a></li>
   <li><a href="#summary-plot" id="toc-summary-plot" class="nav-link" data-scroll-target="#summary-plot"><strong>Summary Plot</strong></a></li>
+  <li><a href="#main-questions-revisited" id="toc-main-questions-revisited" class="nav-link" data-scroll-target="#main-questions-revisited"><strong>Main Questions Revisited</strong></a></li>
   </ul></li>
-  <li><a href="#suggested-homework" id="toc-suggested-homework" class="nav-link" data-scroll-target="#suggested-homework"><strong>Suggested Homework</strong></a></li>
+  <li><a href="#continued-learning" id="toc-continued-learning" class="nav-link" data-scroll-target="#continued-learning"><strong>Continued Learning</strong></a>
+  <ul class="collapse">
+  <li><a href="#advancement-exercises" id="toc-advancement-exercises" class="nav-link" data-scroll-target="#advancement-exercises">Advancement Exercises</a>
+  <ul class="collapse">
+  <li><a href="#beginner" id="toc-beginner" class="nav-link" data-scroll-target="#beginner">Beginner</a></li>
+  <li><a href="#intermediate" id="toc-intermediate" class="nav-link" data-scroll-target="#intermediate">Intermediate</a></li>
+  <li><a href="#advanced" id="toc-advanced" class="nav-link" data-scroll-target="#advanced">Advanced</a></li>
+  </ul></li>
+  </ul></li>
   <li><a href="#additional-information" id="toc-additional-information" class="nav-link" data-scroll-target="#additional-information"><strong>Additional Information</strong></a>
   <ul class="collapse">
   <li><a href="#helpful-links" id="toc-helpful-links" class="nav-link" data-scroll-target="#helpful-links"><strong>Helpful Links</strong></a></li>
+  <li><a href="#glossary" id="toc-glossary" class="nav-link" data-scroll-target="#glossary">Glossary</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   <li><a href="#session-info" id="toc-session-info" class="nav-link" data-scroll-target="#session-info"><strong>Session Info</strong></a></li>
   <li><a href="#acknowledgments" id="toc-acknowledgments" class="nav-link" data-scroll-target="#acknowledgments"><strong>Acknowledgments</strong></a></li>
   </ul></li>
@@ -182,11 +239,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title"><strong>Biomedical Open Case Studies: {Title}</strong></h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<h1 class="title"><strong>Biomedical Open Case Studies: {Fill In Title}</strong></h1>
 </div>
 
 
@@ -204,58 +261,270 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <!--
+  Update above to exclude optional or new sections by changing from true to false.
   Update the various qmd documents below with each component of a Bio-OCS case study.
   Besides filling in the title in the header of this document, no other changes should be necessary within this file.
-  You may chose to remove the data exploration step if it's not necessary.
+  Use the `include-sections` within the header to toggle section inclusion/exclusion as needed.
+  For documentation on quarto syntax possibilities, use https://quarto.org/docs/authoring/markdown-basics.html.
+  Examples in the documentation range from including images and videos to including margin notes, annotating code, and linking within a document.
 -->
-<section id="section" class="level4 outline">
-<h4 class="outline anchored" data-anchor-id="section"></h4>
-<!--
-Update path as needed or consider using ottrpal::include_slide() with a publicly viewable slide deck.
-See image here for example: https://www.opencasestudies.org/ocs-bp-school-shootings-dashboard/
+<!-- 
+The following css code enables the tabset sections to have light yellow by default and white if we use .white when we initiate it. The disclaimer tabset section in the frontmatter shows how to change the background to white. Note that this needs to be done here in the index qmd files, not the css file, as quarto overrides it otherwise. So please do not remove the css code below. 
 -->
 <div class="cell">
+<style type="text/css">
+.panel-tabset .tab-content{
+  background-color: lightyellow;
+</style>
+</div>
+<div class="cell">
+<style type="text/css">
+.panel-tabset.white .tab-content{
+  background-color: white;
+</style>
+</div>
+<!--
+Replace the image with the appropriate case study slide image with a publicly viewable slide deck.
+See slidedeck here for example: https://docs.google.com/presentation/d/1TEi1D35oiiC21mYR0cKjWuOOpuxm3fTGyCXSqFmjL3I/edit?slide=id.g3f9c5fef626_0_3&pli=1#slide=id.g3f9c5fef626_0_3
+See image here for example: https://www.opencasestudies.org/ocs-bio-version-control/
+-->
+<div class="outline">
+<div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div>
+<div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="img/mainplot.png" class="img-fluid figure-img">{width=800 px}</p>
+<p><a href="index_files/figure-html//1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0_p.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="index_files/figure-html//1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0_p.png" class="img-fluid quarto-figure quarto-figure-center figure-img" alt="Version control can help you keep track of changes over time, simplifying collaboration and letting you easily return to a previous version." width="480"></a></p>
 </figure>
 </div>
 </div>
 </div>
-</section>
-<section id="section-1" class="level4">
-<h4 class="anchored" data-anchor-id="section-1"></h4>
+</div>
+<!--
+please keep the following \ for a line break between the image and disclaimers
+-->
+<p><br>
+</p>
 <!--
 The disclaimer block, license block, and funding info generally will not need updated
 
 Please update the access information (e.g., github link and data access)
 as well as any system or server requirements to work with the data
 -->
-<div class="disclaimer_block">
-<p><strong>Disclaimer</strong>: The purpose of the <a href="https://opencasestudies.github.io" target="_blank">Open Case Studies</a> project is <strong>to demonstrate the use of various data science methods, tools, and software in the context of messy, real-world data</strong>. A given case study does not cover all aspects of the research process, is not claiming to be the most appropriate way to analyze a given data set, and should not be used in the context of making policy decisions without external consultation from scientific experts. In addition, due to size constraints, datasets used within a case study may be subset of the original/full dataset.</p>
+<!-- this is how we add a tabset section that is not yellow -->
+<div class="tabset-margin-container"></div><div class="panel-tabset white frontmatter-tabs">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Disclaimer</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">License</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false">Funding</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-4" role="tab" aria-controls="tabset-1-4" aria-selected="false">Cite</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-5" role="tab" aria-controls="tabset-1-5" aria-selected="false">GitHub</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-6-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-6" role="tab" aria-controls="tabset-1-6" aria-selected="false">Keywords</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-7-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-7" role="tab" aria-controls="tabset-1-7" aria-selected="false">Reviewers</a></li></ul>
+<div class="tab-content white frontmatter-tabs">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="disclaimer_box">
+<div class="disclaimer_box_header">
+<p>Disclaimer</p>
 </div>
-<div class="license_block">
-<p>This work is licensed under the Creative Commons Attribution-NonCommerical 3.0 <a href="https://creativecommons.org/licenses/by-nc/3.0/us/" target="_blank">(CC BY-NC 3.0)</a> United States License.</p>
+<div class="inner_block">
+<p>The purpose of the <a href="https://opencasestudies.github.io" target="_blank">Open Case Studies</a> project is <strong>to demonstrate the use of various data science methods, tools, and software in the context of messy, real-world data</strong>. A given case study does not cover all aspects of the research process, is not claiming to be the most appropriate way to analyze a given data set, and should not be used in the context of making policy or clinical decisions without external consultation from scientific experts or medical care professionals. In addition, due to size constraints, datasets used within a case study may be a subset of the original/full dataset.</p>
 </div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="license_box">
+<div class="license_box_header">
+<p>License information</p>
+</div>
+<div class="inner_block">
+<p>This work is licensed under the Creative Commons Attribution-NonCommercial 4.0 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" target="_blank">(CC BY-NC 4.0)</a> United States License unless otherwise noted.</p>
+</div>
+</div>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<div class="funding_box">
+<div class="funding_box_header">
+<p>Funding information</p>
+</div>
+<div class="inner_block">
+<p>This work is funded through the National Institutes of Health, specifically the National Institute of General Medical Sciences: Grant Number 1R25GM160622.</p>
+</div>
+</div>
+</div>
+<div id="tabset-1-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-4-tab">
 <!--
-Funding info should be included here
+The reference block (specifically the inner_block) should be updated to reflect how this case study should be cited
 -->
-<hr>
+<div class="reference_box">
+<div class="reference_box_header">
+<p>To cite this case study, please use:</p>
+</div>
+<div class="inner_block">
+<p>{Fill In Authors}. {(YEAR)}. {github source url}. {Title} {(Version)}.</p>
+</div>
+</div>
+<p><strong>Author attributions</strong></p>
+<p>Attributions follow the CRediT framework and are defined in <a href="https://zenodo.org/records/18421449">this document</a>.</p>
+<ul>
+<li><strong>Author 1</strong>: Conceptualization (equal); formal analysis (lead); methodology (lead); writing - original draft (lead).</li>
+<li><strong>Author 2</strong>:</li>
+<li><strong>Author 3</strong>:</li>
+<li>…</li>
+<li><strong><a href="https://avahoffman.com/">Ava Hoffman</a></strong>: Funding acquisition (equal); supervision (equal); writing - review and editing (equal).</li>
+<li><strong><a href="https://carriewright11.github.io/">Carrie Wright</a></strong>: Conceptualization (equal); funding acquisition (equal); supervision (equal); writing - review and editing (equal).</li>
+<li></li>
+</ul>
+<p>The infrastructure for this case study comes from the <a href="https://github.com/opencasestudies/ocs-template-quarto">BioOCS Case Study Template</a> and was developed and maintained by <a href="https://kweav.github.io/">Kathryn J. Isaac</a>, <a href="https://svteichman.github.io/">Sarah Teichman</a>, and <a href="https://carriewright11.github.io/">Carrie Wright</a>. The template was built using <a href="https://www.ottrproject.org/">OTTR</a>.</p>
+<!--
+Author Info
+-->
+</div>
+<div id="tabset-1-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-5-tab">
 <!--
 UPDATE: ACCESS Information (github source and data)
 In this space, provide an open access link to the case study source files.
 This is necessary for users to get access to case study data, at a minimum.
 See the following example from a previous case study (prior to Motivation section): https://www.opencasestudies.org/ocs-bp-co2-emissions/
 -->
+<div class="github_repo_box">
+<div class="github_repo_box_header">
+<p>GitHub repository</p>
+</div>
+<div class="inner_block">
 <p>To access the GitHub repository for this case study see here: {LINK}</p>
+</div>
+</div>
 <!--
 If the data isn't in the main github repository, be sure to describe and link to the open source location of the data and how to access it
 -->
+</div>
+<div id="tabset-1-6" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-6-tab">
+<div class="keyword_box">
+<div class="keyword_box_header">
+<p>Keywords</p>
+</div>
+<div class="inner_block">
+<ul>
+<li><strong>Keyword 1</strong>: Brief description</li>
+<li><strong>Keyword 2</strong>: Short definition</li>
+<li><strong>Keyword 3</strong>: Quick note</li>
+<li>…</li>
+<li><strong>Keyword n</strong>: Small background</li>
+</ul>
+<!-- Note that keywords should be the types of words that you'd use for a conference abstract or grant submission; focus on the emerging tech or best practice that is being covered as well as the specific part of the task/analysis/visualization that is being shown. Just a quick way to overview what skills/topics are part of the case study -->
+</div>
+</div>
+</div>
+<div id="tabset-1-7" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-7-tab">
+<div class="reviewer_box">
+<div class="reviewer_box_header">
+<p>Case study reviewers</p>
+</div>
+<div class="inner_block">
+<ul>
+<li><a href="some_url.html">Reviewer 1</a> provided their expert review throughout the development of this case study for the __ topic.</li>
+<li><a href="some_other_url.html">Reviewer 2</a> provided their expert review in the planning, analysis, and narrative phases of development of this case study for the __ topic.</li>
+<li>Ethicist <a href="https://sph.umich.edu/faculty-profiles/platt-jodyn.html">Jodyn Platt</a> provided their expert review of the ethical considerations of the case study.</li>
+<li><a href="final_url.html">Reviewer q</a> provided their expert review on the educational strategies used throughout this case study.</li>
+</ul>
+<!--
+Author information
+-->
+</div>
+</div>
 <!--
 Include bioOCSdata package information once ready/applicable
 -->
-<hr>
+</div>
+</div>
+</div>
+<section id="prerequisites" class="level2">
+<h2 class="anchored" data-anchor-id="prerequisites">Prerequisites</h2>
+<div class="prereq_box">
+<div class="prereq_box_header">
+<p>Prerequisites</p>
+</div>
+<div class="inner_block">
+<p>Add a list of prerequisites here.</p>
+</div>
+</div>
+</section>
+<section id="how-to-use-this-case-study" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-use-this-case-study">How to Use This Case Study</h2>
+<div style="border: 4px solid black; padding: 1em;">
+<p>The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice).</p>
+<p>This case study is modular, which means that you can work through the full case study, or choose sections that focus on the desired skills that you would like to learn and practice. The <a href="add link to objective map here!">learning objective map</a> can be used to determine which sections of the case study correspond with each learning objective.</p>
+<p>The <a href="add link to continued learning section">continued learning section</a> at the end of the case study will provide suggestions to practice the skills learned in the case study and to continue learning.</p>
+<p>All images:</p>
+<ul>
+<li>have screen-readable alt text which can also be viewed by hovering over an image for several seconds.</li>
+<li>can be enlarged by clicking on the image.</li>
+</ul>
+<!--
+Fill in links to objective map and continued learning section above and to decision map within the decision point box below, and then delete this paragraph. 
+-->
+<details>
+<summary>
+Click here to learn more about the format of this case study:
+</summary>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true">Instructions</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<p>Instructions will appear in yellow tabs throughout the case study.</p>
+</div>
+</div>
+</div>
+<div class="definition_box">
+<div class="definition_box_header">
+<p>Definition</p>
+</div>
+<div class="inner_block">
+<p>Definition boxes will define key terms for the case study. Other terms that may be unfamiliar will be included in the glossary. These terms will appear in the case study highlighted with purple text, and can be clicked on to see the definition, such as <button class="glossary"><span class="def"></span>Term 1</button>.</p>
+</div>
+</div>
+<div class="think_question">
+<div class="think_question_header">
+<p>Question opportunity</p>
+</div>
+<div class="inner_block">
+<p>Question opportunities will give you the chance to test your comprehension.</p>
+<details>
+<summary>
+Answer
+</summary>
+Some questions will have answers that can be clicked-to-expand to evaluate your own responses.
+</details>
+</div>
+</div>
+<details class="reproducibility expandable-box">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
+<p>Reproducibility boxes will highlight specific reproducibility guidelines or best practices as they come up within the case study.</p>
+</div>
+</details>
+<details class="decision-point expandable-box">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Decision point boxes can be expanded to describe considerations around a decision that must be made in a specific step of the case study. The full set of decision points will be summarized in the <a href="link to decision point map">decision point map</a>.</p>
+</div>
+</details>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>Troubleshooting boxes can be expanded to describe a common problem that may occur at a specific step of the case study, as well as ways to troubleshoot the problem.</p>
+</div>
+</details>
+<details class="ai-considerations expandable-box">
+<summary><img src="assets/box_images/ai.png" class="expandable-box-icon"> AI use considerations</summary>
+<div class="expandable-box-content">
+<p>AI use consideration boxes will make suggestions for specific tasks or particular cautions. Margin notes provide more details. Please carefully review these notes if using AI for your own work.</p>
+<p><u>Context:</u></p>
+<p>Context for the specific AI use will be provided here.</p>
+<p><u>Suggested Prompt:</u></p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode default code-overflow-wrap code-with-copy"><code class="sourceCode default"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>Suggested prompts to be copied and pasted will be provided here. </span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><u>Validation:</u> Additional guidance to check or validate the AI response will be provided here.</p>
+</div>
+</details>
+</details>
+<p>While these case studies follow similar formats and include the same sections and components, they each have some unique elements.</p>
+<!--
+Describe what is unique about this case study, or remove this paragraph!*
+-->
+</div>
 <!--
 UPDATE: SYSTEM, SERVER, or MOCK COMPUTING Information:
 
@@ -264,40 +533,131 @@ or submit a mock computing job within the learnr environment in order to receive
 In essence this section is useful to provide information to learners on how to work with the data and follow along with this case study.
 This section may not be needed for all case studies and can be removed if not
 -->
-<hr>
-<!--
-The reference block should be updated to reflect how this case study should be cited
--->
-<div class="reference_block">
-<p>To cite this case study, please use:</p>
-<p>{Fill In Authors}. {(YEAR)}. {github source url}. {Title} {(Version)}.</p>
-</div>
 <!--
 Describe the biological motivation for this case study.
 Include relevant explanatory images and references throughout.
 See this previous case study as an example: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Motivation
+Images or videos may be helpful so this includes an example of including an image.
 -->
 </section>
 <section id="motivation" class="level1">
 <h1><strong>Motivation</strong></h1>
 <hr>
 <p>This case study explores {}…</p>
+<div class="definition_box">
+<div class="definition_box_header">
+<p>Definition</p>
+</div>
+<div class="inner_block">
+<p>Provide the definition here</p>
+</div>
+</div>
+<p>Images are very helpful within this section….</p>
+<p><a href="img/motivation_map_of_monitors.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="img/motivation_map_of_monitors.jpg" class="img-fluid" alt="Map showing location of air pollution monitors across the US." width="800"></a></p>
+<p>In these background citations, you may want to reference information like <a href="https://doi.org/10.1093/comjnl/27.2.97">knuth, 1984</a> <span class="citation" data-cites="knuth84">(<a href="#ref-knuth84" role="doc-biblioref">Knuth 1984</a>)</span>. These will automatically be added into the References subsection of the Additional Information section near the end of the case study. It is good to also add a direct link the the reference where appropriate. See the <code>references.bib</code> file for where <code>@knuth84</code> came from. Tools like Zotero can help you get the bib version of the citation and some journals will help you copy paste it more readily.</p>
+<p>If we do not reference the motivating references in this section, they <strong>will not</strong> appear in the references box at the end of the section <span class="citation" data-cites="Wright_etal_2024 Savonen_etal_2023">(<a href="#ref-Wright_etal_2024" role="doc-biblioref">Wright et al. 2024</a>; <a href="#ref-Savonen_etal_2023" role="doc-biblioref">Savonen et al. 2023</a>)</span></p>
+<p>This template also utilizes a <a href="https://github.com/debruine/quarto-glossary">quarto extension</a> to enable some glossary functionality. <button class="glossary"><span class="def"></span>Term 1</button> is an example where if you click and hold “Term 1”, the definition stored in <code>glossary.yml</code> for “Term 1” will be displayed. The shortcode used within the text that is rendered automatically by the extension is {{&lt; glossary “Term 1” &gt;}}. Similarly {{&lt; glossary Term2 &gt;}} will unlock the same functionality for <code>Term2</code> also stored in <code>glossary.yml</code>: <button class="glossary"><span class="def">Definition of Term 2</span>Term2</button>. Adding terms to <code>glossary.yml</code> uses the following pattern. Note the two spaces at the beginning of each definition line.</p>
+<div class="code-with-filename">
+<div class="code-with-filename-file">
+<pre><strong>glossary.yml</strong></pre>
+</div>
+<div class="sourceCode" id="cb2" data-filename="glossary.yml"><pre class="sourceCode default code-with-copy"><code class="sourceCode default"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>Term 1: |</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  Definition of Term 1</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>Term2: |</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  Definition of Term2</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<p>We’ve added code to print out all of the terms stored in <code>glossary.yml</code> as a table within the Additional Information section before listing references. Note that this is in place of the table functionality from the extension and this will display every term in the <code>.yml</code> file whether it is referenced in the case study or not.</p>
 <hr>
+<!--
+This file creates a motivating resources reference box that lists citations motivating this case study.
+
+For citations that you want in this box:
+1. Add the bib entry for the citation to the resources/motivational_refs.bib file
+2. Use `addNoteBefore()` function call below to add a bold descriptive header in front of the rendered citation. Arguments should be (1) the citation key or bib ID for that reference (the one you'd use with '@' for an in-text citation) and (2) a short topic note about the resource. Example: `addNoteBefore('Wright_etal_2024', 'Open Case Studies project:');`
+3. Ensure that each of your motivating references are referenced with the usual `@citation_key` approach within the `_motivation.qmd` file
+4. Do not edit other content in this file
+-->
+<!--
+No edits are needed for this .reference_box section
+Note that this reference box and multiple bib file setup is supported by the multibib quarto extension
+-->
+<div class="reference_box">
+<div class="reference_box_header">
+<p>Motivating resources:</p>
+</div>
+<div class="inner_block">
+<p>This case study is motivated by these guiding resources to discuss the following topics:</p>
+<div id="refs-motivational" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-Savonen_etal_2023" class="csl-entry" role="listitem">
+Savonen, Candace, Carrie Wright, Ava M. Hoffman, John Muschelli, Katherine Cox, Frederick J. Tan, and Jeffrey T. Leek. 2023. <span>“Open-Source Tools for Training Resources – OTTR.”</span> <em>Journal of Statistics and Data Science Education</em> 31 (1): 57–65. <a href="https://doi.org/10.1080/26939169.2022.2118646">https://doi.org/10.1080/26939169.2022.2118646</a>.
+</div>
+<div id="ref-Wright_etal_2024" class="csl-entry" role="listitem">
+Wright, Carrie, Qier Meng, Michael R. Breshock, Lyla Atta, Margaret A. Taub, Leah R. Jager, John Muschelli, and Stephanie C. Hicks. 2024. <span>“Open Case Studies: Statistics and Data Science Education Through Real-World Applications.”</span> <em>Journal of Statistics and Data Science Education</em> 32 (4): 331–44. <a href="https://doi.org/10.1080/26939169.2024.2394541">https://doi.org/10.1080/26939169.2024.2394541</a>.
+</div>
+</div>
+</div>
+</div>
+<!--
+Script suggested by Google Gemini with style updates from Ava
+Documentation written in collaboration with Google Gemini.
+
+Only edit the `addNoteBefore()` function calls within this script in the "//Inject your specific notes using the citation keys" portion of the script
+
+Script is below the reference box where quarto will render the citations so it makes changes to that rendered HTML material
+-->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  /**
+   * Helper function to inject bolded text cleanly above citations
+   * @param {string} refId - The citation key from your .bib file
+   * @param {string} text - the short label (topic) you want to display before the citation as bolded text
+   */
+  function addNoteBefore(refId, text) {
+    //Quarto adds 'ref-' to the front of citation keys when rendering the HTML elements
+    //search and find element in rendered document using the provided citation key from .bib file to find the combined ref- string
+    //that reference is named el
+    const el = document.getElementById('ref-' + refId);
+    // verify that an element corresponding to that citation key is found. Won't break rendering if citation key is missing, misspelled, etc.
+    if (el) {
+      // create a new, empty HTML div named noteDiv
+      const noteDiv = document.createElement('div');
+      // apply custom styling to the new div such as using display:block to force the label onto its own line above the citation and font-weight: bold to bold the label
+      noteDiv.style.cssText = "margin-top: 20px; color: #000000; font-size: 0.9em; text-indent: 0; padding-left: 0; display: block; font-weight: bold;";
+      // add label to noteDiv
+      noteDiv.innerHTML = text;
+      // insert the html div with the bolded label before the first child node of the reference (author's name)
+      el.insertBefore(noteDiv, el.firstChild);
+      el.style.cssText = "margin-left: -20px;";
+    }
+  }
+
+  // Inject specific notes using the corresponding citation keys by calling the function defined above
+  addNoteBefore('Wright_etal_2024', 'Open Case Studies project:');
+  addNoteBefore('Savonen_etal_2023', 'OTTR tool:');
+  // Add or remove citation notes here as needed for each reference in resources/motivational_refs.bib following the pattern addNoteBefore('{Reference ID from .bib file}', '{Topic description}:');
+
+});
+</script>
 <!--
 Describe the main biological questions for this case study.
 What will our analysis aim to answer? There can be more than 2.
+Fill them in within the inner_block section, but leave the custom box syntax
 See this previous case study as an example: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Main_Questions
 -->
 </section>
 <section id="main-question" class="level1">
 <h1><strong>Main Question</strong></h1>
 <hr>
-<div class="main_question_block">
-<p><b><u> Our main question: </u></b></p>
+<div class="main_question">
+<div class="main_question_header">
+<p>Our main question(s)</p>
+</div>
+<div class="inner_block">
 <ol type="1">
 <li>Question 1</li>
 <li>Question 2</li>
 </ol>
+</div>
 </div>
 <hr>
 </section>
@@ -338,45 +698,63 @@ Previous Open Case Studies do not have an example of this.
 </ol>
 <hr>
 <!--
-load all the packages used in the case study analysis in the code chunk below
-(try to use tidyverse over base R).
-Fill out the table and add rows as necessary providing a link to the source and briefly explaining its use for each package
+Don't adjust the shortcode or the table header in this file, only the markdown table contents
 -->
-<p>We will begin by loading the packages that we will need:</p>
-<div class="cell">
-<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">#add library() calls</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(here)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<div class="cell-output cell-output-stderr">
-<pre><code>here() starts at /home</code></pre>
+<section id="objectives-map" class="level2">
+<h2 class="anchored" data-anchor-id="objectives-map"><strong>Objectives Map</strong></h2>
+<div class="callout callout-style-default callout-note callout-titled" title="Objectives Map: Where It Is Covered">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
+<div class="callout-title-container flex-fill">
+Objectives Map: Where It Is Covered
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>Package</th>
-<th>Use</th>
+<th style="text-align: left;">Learning Goal</th>
+<th style="text-align: left;">Applications / Practice</th>
+<th style="text-align: left;">Location</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><a href="{Documentation URL}" target="_blank">{Package Name}</a></td>
-<td>{Package use}</td>
+<td style="text-align: left;">Term related to a learning objective</td>
+<td style="text-align: left;">Description of action or activity that will reinforce that LO</td>
+<td style="text-align: left;"><a href="https://www.opencasestudies.org/ocs-template-quarto/#data-import">Data Import</a></td>
 </tr>
 <tr class="even">
-<td><a href="{Documentation URL}" target="_blank">{Package Name}</a></td>
-<td>{Package use}</td>
+<td style="text-align: left;">Another term</td>
+<td style="text-align: left;">Description of its activity</td>
+<td style="text-align: left;"><a href="https://www.opencasestudies.org/ocs-template-quarto/#data-wrangling">Data Wrangling</a></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Another learning objective concept</td>
+<td style="text-align: left;">Another description of this one’s activity</td>
+<td style="text-align: left;"><a href="https://www.opencasestudies.org/ocs-template-quarto/#data-visualization">Data Visualization</a></td>
 </tr>
 </tbody>
 </table>
-<p>The first time we use a function, we will use the <code>::</code> to indicate which package we are using. Unless we have overlapping function names, this is not necessary, but we will include it here to be informative about where the functions we will use come from.</p>
+</div>
+</div>
+</div>
+<hr>
 <!--
-More details on the background on the case study topic as well its relation to biomedical science
+More details on the background on the case study topic as well its relation to biomedical science.
+Videos or images may be helpful so this includes an example of embedding a video.
 -->
+</section>
 </section>
 <section id="context" class="level1">
 <h1><strong>Context</strong></h1>
 <hr>
 <p>{FILL IN}</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/j-I0Zgicjsk" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <hr>
 <!--
 Describe the data to be analyzed and where it came from.
@@ -400,11 +778,11 @@ You may want to include a table about file or variable info.
 <tbody>
 <tr class="odd">
 <td><strong>variable1</strong></td>
-<td>Variable info <br> – more details <br> – more detials <br> <strong>Example</strong>: Content content</td>
+<td>Variable info <br> – more details <br> – more details <br> <strong>Example</strong>: Content content</td>
 </tr>
 <tr class="even">
 <td><strong>variable2</strong></td>
-<td>Variable info <br> – more details <br> – more detials <br> <strong>Example</strong>: Content content</td>
+<td>Variable info <br> – more details <br> – more details <br> <strong>Example</strong>: Content content</td>
 </tr>
 </tbody>
 </table>
@@ -443,6 +821,76 @@ Examples may include: how identifiable (or re-identifiable) is your data? cell l
 <!--
 Consider incorporating a checklist of statements that learners should answer/discuss for every case study for bioethics principles.
 -->
+</section>
+<section id="packages-and-setup" class="level1">
+<h1><strong>Packages and Setup</strong></h1>
+<hr>
+<!--
+load all the packages used in the case study analysis in the code chunk below
+(try to use tidyverse over base R).
+Fill out the table and add rows as necessary providing a link to the source and briefly explaining its use for each package
+-->
+<p>We will begin by loading the packages that we will need:</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false">Python</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">#add library() calls</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(here)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>here() starts at /home</code></pre>
+</div>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Package</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="{Documentation URL}" target="_blank">{Package Name}</a></td>
+<td>{Package use}</td>
+</tr>
+<tr class="even">
+<td><a href="{Documentation URL}" target="_blank">{Package Name}</a></td>
+<td>{Package use}</td>
+</tr>
+<tr class="odd">
+<td><a href="https://doi.org/10.32614/CRAN.package.sessioninfo">sessioninfo</a></td>
+<td>Provides information about the current R session, including package versions</td>
+</tr>
+</tbody>
+</table>
+<p>The first time we use a function, we will use the <code>::</code> to indicate which package we are using. Unless we have overlapping function names, this is not necessary, but we will include it here to be informative about where the functions we will use come from.</p>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Package</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="{Documentation URL}" target="_blank">{Package Name}</a></td>
+<td>{Package use}</td>
+</tr>
+<tr class="even">
+<td><a href="{Documentation URL}" target="_blank">{Package Name}</a></td>
+<td>{Package use}</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
 <!--
 Update the file paths as needed throughout
 -->
@@ -461,8 +909,12 @@ Within your case study project folder,
 put the data files as they came from the source into a 'data/raw/' subfolder
 and use the `here` package. See the following example and update with your data:
 -->
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false">Python</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>pm <span class="ot">&lt;-</span>readr<span class="sc">::</span><span class="fu">read_csv</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"raw"</span>, <span class="st">"pm25_data.csv"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>pm <span class="ot">&lt;-</span>readr<span class="sc">::</span><span class="fu">read_csv</span>(<span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"raw"</span>, <span class="st">"pm25_data.csv"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Rows: 876 Columns: 50
 ── Column specification ────────────────────────────────────────────────────────
@@ -474,13 +926,45 @@ dbl (47): id, value, fips, lat, lon, CMAQ, zcta, zcta_area, zcta_pop, imp_a5...
 ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.</code></pre>
 </div>
 </div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>pm <span class="op">=</span> pd.read_csv(<span class="st">"data/raw/pm25_data.csv"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+</div>
+</div>
+</div>
 <!--
 At the end of the data import section, save the imported data as .rda files
 to allow users to stop and pick up where they left off:
 -->
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false">Python</a></li></ul>
+<div class="tab-content">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
 <div class="cell">
-<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">save</span>(pm, <span class="at">file =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"imported"</span>, <span class="st">"pm25_data_imported.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">save</span>(pm, <span class="at">file =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"imported"</span>, <span class="st">"pm25_data_imported.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>pm.to_hdf(<span class="st">"data/imported/pm_data_imported.h5"</span>, key<span class="op">=</span><span class="st">'pm'</span>, <span class="bu">format</span><span class="op">=</span><span class="st">'table'</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+</div>
+</div>
+</div>
+<details class="decision-point expandable-box">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Include decision point content here…</p>
+</div>
+</details>
+<details class="decision-point expandable-box" open="">
+<summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
+<div class="expandable-box-content">
+<p>Include decision point content here that is open by default…</p>
+</div>
+</details>
 <!--
 NOTE that depending on the size of the data for Bio-OCS, the data may not be in the case study project folder directly
 and may need to be imported from an external source
@@ -500,8 +984,20 @@ At the end of this section, save incremental data so that users can pause and co
 <h1><strong>Data Wrangling</strong></h1>
 <hr>
 <p>If you have been following along but stopped, we could load our imported data like so:</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false">Python</a></li></ul>
+<div class="tab-content">
+<div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
 <div class="cell">
-<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"imported"</span>, <span class="st">"pm25_data_imported.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"imported"</span>, <span class="st">"pm25_data_imported.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+</div>
+<div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>pm <span class="op">=</span> pd.read_hdf(<span class="st">"data/imported/pm_data_imported.h5"</span>, key <span class="op">=</span> <span class="st">"pm"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+</div>
+</div>
 </div>
 <hr>
 <details>
@@ -510,18 +1006,60 @@ If you skipped the data import section click here.
 </summary>
 <p>An RDA version (stands for R data) of the data can be found <a href="https://github.com//opencasestudies/ocs-bp-co2-emissions/tree/master/data/imported">here</a> or slightly more directly <a href="https://raw.githubusercontent.com/opencasestudies/ocs-bp-co2-emissions/master/data/imported/co2_data_imported.rda">here</a>. Download this file and then place it in your current working directory within a subdirectory called “imported” within a directory called “data” to use the following code. We used an RStudio project and the <a href="https://github.com/jennybc/here_here"><code>here</code> package</a> to navigate to the file more easily.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"imported"</span>, <span class="st">"co2_data_imported.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"imported"</span>, <span class="st">"co2_data_imported.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </details>
 <hr>
 <!--
 Use this section to explain step-by-step the data wrangling process used to prepare the data for analysis.
+This includes an example of code annotation with Quarto. See the documentation for more information: https://quarto.org/docs/authoring/code-annotation.html
 -->
 <p>To allow users to skip import and wrangling we will save the data as an RDA file as well as a CSV file as this is often useful to send our data to collaborators. We will save this in a “wrangled” subdirectory of our “data” directory of our working directory.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true">R</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false">Python</a></li></ul>
+<div class="tab-content">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
 <div class="cell">
-<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">save</span>(pm, <span class="at">file =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>readr<span class="sc">::</span><span class="fu">write_csv</span>(pm, <span class="at">file =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>,<span class="st">"wrangled"</span>, <span class="st">"wrangled_data.csv"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="annotated-cell-16"><pre class="sourceCode r code-annotation-code code-with-copy code-annotated"><code class="sourceCode r"><a class="code-annotation-anchor" data-target-cell="annotated-cell-16" data-target-annotation="1" onclick="event.preventDefault();">1</a><span id="annotated-cell-16-1" class="code-annotation-target"><a href="#annotated-cell-16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">save</span>(pm, <span class="at">file =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span>
+<a class="code-annotation-anchor" data-target-cell="annotated-cell-16" data-target-annotation="2" onclick="event.preventDefault();">2</a><span id="annotated-cell-16-2" class="code-annotation-target"><a href="#annotated-cell-16-2" aria-hidden="true" tabindex="-1"></a>readr<span class="sc">::</span><span class="fu">write_csv</span>(pm, <span class="at">file =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>,<span class="st">"wrangled"</span>,</span>
+<span id="annotated-cell-16-3"><a href="#annotated-cell-16-3" aria-hidden="true" tabindex="-1"></a>                                       <span class="st">"wrangled_data.csv"</span>))</span><div class="code-annotation-gutter-bg"></div><div class="code-annotation-gutter"></div></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-annotation">
+<dl class="code-annotation-container-grid">
+<dt data-target-cell="annotated-cell-16" data-target-annotation="1">1</dt>
+<dd>
+<span data-code-cell="annotated-cell-16" data-code-lines="1" data-code-annotation="1">saving the data as an RDA file within the wrangled data subdirectory</span>
+</dd>
+<dt data-target-cell="annotated-cell-16" data-target-annotation="2">2</dt>
+<dd>
+<span data-code-cell="annotated-cell-16" data-code-lines="2,3" data-code-annotation="2">saving the data as a CSV file within the wrangled data subdirectory</span>
+</dd>
+</dl>
 </div>
+</div>
+<!--
+Note that with this code annotation example, we've used a new line to space the code so that the annotation doesn't overlay the code
+-->
+</div>
+<div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>pm.to_hdf(<span class="st">"data/wrangled/wrangled_data.h5"</span>, key <span class="op">=</span> <span class="st">'pm'</span>, <span class="bu">format</span><span class="op">=</span><span class="st">'table'</span>)</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>pm.to_csv(<span class="st">"data/wrangled/wrangled_data_py.csv"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</div>
+</div>
+</div>
+</div>
+<details class="troubleshooting expandable-box">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>Include troubleshooting content here…</p>
+</div>
+</details>
+<details class="troubleshooting expandable-box" open="">
+<summary><img src="assets/box_images/wrench.png" class="expandable-box-icon"> Troubleshooting</summary>
+<div class="expandable-box-content">
+<p>Include troubleshooting content here that is open by default…</p>
+</div>
+</details>
 <!--
 Replace `pm` above with the name of the data object created at the end of data wrangling.
 -->
@@ -538,16 +1076,16 @@ At the end of this section, save incremental data so that users can pause and co
 <hr>
 <p>If you have been following along but stopped, we could load our wrangled data like so:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <hr>
-<details>
+<details class="details-basic">
 <summary>
 If you skipped the data import section click here.
 </summary>
 <p>An RDA file (stands for R data) of the data can be found <a href="https://github.com//opencasestudies/ocs-bp-co2-emissions/tree/master/data/wrangled">here</a> or slightly more directly <a href="https://raw.githubusercontent.com/opencasestudies/ocs-bp-co2-emissions/master/data/wrangled/wrangled_data.rda">here</a>. Download this file and then place it in your current working directory within a subdirectory called “wrangled” within a subdirectory called “data” to use the following code. We used an RStudio project and the <a href="https://github.com/jennybc/here_here"><code>here</code> package</a> to navigate to the file more easily.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </details>
 <hr>
@@ -561,12 +1099,12 @@ please save the most recent version of the data similar to previous sections.
 -->
 <hr>
 </section>
-<section id="data-analysis" class="level1">
+<section id="data-analysis" class="level1 page-columns page-full">
 <h1><strong>Data Analysis</strong></h1>
 <hr>
 <p>If you have been following along but stopped, we could load our wrangled data like so:</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 <hr>
 <details>
@@ -575,14 +1113,145 @@ If you skipped the data import section click here.
 </summary>
 <p>An RDA file (stands for R data) of the data can be found <a href="https://github.com//opencasestudies/ocs-bp-co2-emissions/tree/master/data/wrangled">here</a> or slightly more directly <a href="https://raw.githubusercontent.com/opencasestudies/ocs-bp-co2-emissions/master/data/wrangled/wrangled_data.rda">here</a>. Download this file and then place it in your current working directory within a subdirectory called “wrangled” within a subdirectory called “data” to use the following code. We used an RStudio project and the <a href="https://github.com/jennybc/here_here"><code>here</code> package</a> to navigate to the file more easily.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"data"</span>, <span class="st">"wrangled"</span>, <span class="st">"wrangled_data.rda"</span>))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </details>
 <hr>
+<div class="think_question">
+<div class="think_question_header">
+<p>Question opportunity</p>
+</div>
+<div class="inner_block">
+Pose a question about the data analysis.
+<details>
+<summary>
+Answer
+</summary>
+You can use a collapsible details section to provide an answer
+</details>
+</div>
+</div>
+
 <!--
 Use this section to walk through the methods and code used in the data analysis step-by-step.
 Explain how this analysis helps answer the main questions posed earlier in the case study.
 -->
+<div class="no-row-height column-margin column-container"><div class="">
+<p>We might use a column margin note to add an equation or some other annotation for learners or educators.</p>
+</div></div><p>In this section, you may want to provide learners with some guidance on ways to incorporate AI while they are developing their analysis. They may want AI to</p>
+<ul>
+<li>help them debug</li>
+<li>help them refactor code</li>
+<li>help them simplify or suggest ways to validate code</li>
+</ul>
+<p>So, we have developed an AI box that you can pop in whenever you want to do something like this. Note that <strong>every time</strong> an <code>.ai_box</code> is used throughout the case study, a <code>lua</code> filter will automatically add an AI use disclaimer/margin note to accompany the box during rendering.</p>
+<p>You will want to the use the <code>{ .default .code-overflow-wrap }</code> next to the three backticks exactly to make sure that the suggested prompts have a copy button and have wrapped text instead of scroll text</p>
+<details class="ai-considerations expandable-box">
+<summary><img src="assets/box_images/ai.png" class="expandable-box-icon"> AI use considerations</summary>
+<div class="expandable-box-content">
+<p><u>Context:</u> Provide context here</p>
+<p>Note if there is any context (e.g., a script) that the learner should also provide the chatbot in addition to the prompt</p>
+<p><u>Suggested Prompt:</u></p>
+<div class="sourceCode" id="cb19"><pre class="sourceCode default code-overflow-wrap code-with-copy"><code class="sourceCode default"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>Suggested prompt that learners will be able to copy and paste</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><u>Validation:</u> Provide guidance to learners on how they should check or validate the response they have received from AI</p>
+</div>
+</details>
+
+<div class="no-row-height column-margin column-container"><div class="ai-disclaimer">
+<p><strong>AI Use Disclaimer:</strong></p>
+<ul>
+<li><p>Follow any relevant required guidelines/policies for AI use.</p>
+<details>
+<summary>
+<p>Examples</p>
+</summary>
+<p>Your team or lab, institution, funding organization, or publisher. These requirements should take precedence over our suggestions.</p>
+</details></li>
+<li><p>Check AI responses critically, as they may be inaccurate, out-of-date, incomplete, or unnecessarily complicated.</p>
+<details>
+<summary>
+<p>Examples</p>
+</summary>
+<ul>
+<li>Always validate the existence and relevance of suggested citations or packages.</li>
+<li>Review, test, possibly simplify, and work to understand generated code or functions.</li>
+<li>Validate factual information using reliable sources.</li>
+<li>Exercise extra caution with code in certain instances: code that installs packages, accesses or modifies files or data, uses credentials, or sends information over the internet.</li>
+</ul>
+</details></li>
+<li><p><a href="https://aiattribution.github.io/">Disclose</a> your AI use (including model and versions).</p></li>
+<li><p>Never provide sensitive data to a public AI tool.</p>
+<details>
+<summary>
+<p>Examples</p>
+</summary>
+<p>Patient or student data, passwords, credentials, API keys, unpublished manuscripts or grants, and other proprietary code or internal documents.</p>
+</details></li>
+<li><p>Be specific in your prompts and ask the AI tool to help you understand the code.</p></li>
+<li><p>The confidence of an AI tool does not indicate if its responses are correct. They may also agree with you when you are wrong.</p></li>
+<li><p>AI may respond differently to the same repeated prompt. Be sure to document what you can for the sake of reproducibility.</p></li>
+<li><p>Recognize that you may need to iteratively improve your prompt to reach the desired output.</p></li>
+</ul>
+</div></div><details class="ai-considerations expandable-box" open="">
+<summary><img src="assets/box_images/ai.png" class="expandable-box-icon"> AI use considerations</summary>
+<div class="expandable-box-content">
+<p>Here you will provide information about the AI use consideration, using the <code>.open</code> attribute if you want this box to be open by default.</p>
+<p><u>Context:</u> Provide context here</p>
+<p>Note if there is any context (e.g., a script) that the learner should also provide the chatbot in addition to the prompt</p>
+<p><u>Suggested Prompt:</u></p>
+<div class="sourceCode" id="cb20"><pre class="sourceCode default code-overflow-wrap code-with-copy"><code class="sourceCode default"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>Suggested prompt that learners will be able to copy and paste</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<p><u>Validation:</u> Provide guidance to learners on how they should check or validate the response they have received from AI</p>
+</div>
+</details>
+
+<div class="no-row-height column-margin column-container"><div class="ai-disclaimer">
+<p><strong>AI Use Disclaimer:</strong></p>
+<ul>
+<li><p>Follow any relevant required guidelines/policies for AI use.</p>
+<details>
+<summary>
+<p>Examples</p>
+</summary>
+<p>Your team or lab, institution, funding organization, or publisher. These requirements should take precedence over our suggestions.</p>
+</details></li>
+<li><p>Check AI responses critically, as they may be inaccurate, out-of-date, incomplete, or unnecessarily complicated.</p>
+<details>
+<summary>
+<p>Examples</p>
+</summary>
+<ul>
+<li>Always validate the existence and relevance of suggested citations or packages.</li>
+<li>Review, test, possibly simplify, and work to understand generated code or functions.</li>
+<li>Validate factual information using reliable sources.</li>
+<li>Exercise extra caution with code in certain instances: code that installs packages, accesses or modifies files or data, uses credentials, or sends information over the internet.</li>
+</ul>
+</details></li>
+<li><p><a href="https://aiattribution.github.io/">Disclose</a> your AI use (including model and versions).</p></li>
+<li><p>Never provide sensitive data to a public AI tool.</p>
+<details>
+<summary>
+<p>Examples</p>
+</summary>
+<p>Patient or student data, passwords, credentials, API keys, unpublished manuscripts or grants, and other proprietary code or internal documents.</p>
+</details></li>
+<li><p>Be specific in your prompts and ask the AI tool to help you understand the code.</p></li>
+<li><p>The confidence of an AI tool does not indicate if its responses are correct. They may also agree with you when you are wrong.</p></li>
+<li><p>AI may respond differently to the same repeated prompt. Be sure to document what you can for the sake of reproducibility.</p></li>
+<li><p>Recognize that you may need to iteratively improve your prompt to reach the desired output.</p></li>
+</ul>
+</div></div><p>Finally, you may want to provide information about reproducibility considerations …. this box may be appropriate in several places throughout the case study, but perhaps you’ll want a note right before summary. Use something like the following for such cases:</p>
+<details class="reproducibility expandable-box">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
+<p>Here you’ll spotlight the reproducibility consideration or thought…This could be a note about needing a specific script or container or what reproducibility concept this is related to (e.g., file management, etc.)</p>
+</div>
+</details>
+<details class="reproducibility expandable-box" open="">
+<summary><img src="assets/box_images/reproducibility.png" class="expandable-box-icon"> Reproducibility considerations</summary>
+<div class="expandable-box-content">
+<p>Here you’ll spotlight the reproducibility consideration or thought, using the <code>.open</code> attribute if you want the box to be open by default.</p>
+</div>
+</details>
 <hr>
 </section>
 <section id="summary" class="level1">
@@ -608,16 +1277,95 @@ construct a plot here that summarizes the conclusions found in the data, if appl
 (connecting to a main question if possible)
 -->
 <hr>
-</section>
-</section>
-<section id="suggested-homework" class="level1">
-<h1><strong>Suggested Homework</strong></h1>
-<hr>
 <!--
-Suggest extra exercises using this data for students to practice the skills used in the case study.
-Example from a previous case study: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Suggested_Homework
+Don't adjust the shortcode or the table header in this file, only the markdown table contents
+-->
+</section>
+<section id="main-questions-revisited" class="level2">
+<h2 class="anchored" data-anchor-id="main-questions-revisited"><strong>Main Questions Revisited</strong></h2>
+<div class="callout callout-style-default callout-note callout-titled" title="Main Questions Revisited: What Did We Learn">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Main Questions Revisited: What Did We Learn
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 32%">
+<col style="width: 38%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Question</th>
+<th style="text-align: left;">Current answer</th>
+<th style="text-align: left;">Caveat</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Reiteration or restatement of main question</td>
+<td style="text-align: left;">Describe the answer based on case study activities</td>
+<td style="text-align: left;">List any important caveats potentially connecting to earlier limitations</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Another main question</td>
+<td style="text-align: left;">Description of its activity</td>
+<td style="text-align: left;">Caveats for this Q &amp; A</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Another of the main questions</td>
+<td style="text-align: left;">Another description of this one’s activity</td>
+<td style="text-align: left;">Q &amp; A specific caveats</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="continued-learning" class="level1">
+<h1><strong>Continued Learning</strong></h1>
+<hr>
+<div class="next_steps_box">
+<div class="next_steps_box_header">
+<p>Common Next Steps</p>
+</div>
+<div class="inner_block">
+<p>Discuss common next steps for this type of an analysis in this box. Is there a specific number of steps that you need to do before a specific step? Is a “next step” more of an alternate step?</p>
+</div>
+</div>
+<!--
+## Reinforcement Exercises
+
+Uncomment this section if you're suggesting an exercise that reiterates a large portion of the case study so learners can practice a hard skill again, reinforcing topics from the case study
+-->
+<section id="advancement-exercises" class="level2">
+<h2 class="anchored" data-anchor-id="advancement-exercises">Advancement Exercises</h2>
+<p>Use this section to suggest different levels of exercises that build upon topics from the case study … next steps, tangential skills, diving deeper into a side quest, etc.</p>
+<p>Perhaps explain how the suggested exercises relate to the common next steps.</p>
+<section id="beginner" class="level3">
+<h3 class="anchored" data-anchor-id="beginner">Beginner</h3>
+</section>
+<section id="intermediate" class="level3">
+<h3 class="anchored" data-anchor-id="intermediate">Intermediate</h3>
+</section>
+<section id="advanced" class="level3">
+<h3 class="anchored" data-anchor-id="advanced">Advanced</h3>
+<!--
+Example from a previous case study: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Suggested_Homework (though this example doesn't include different levels like Beginner, Intermediate, and Advanced)
 -->
 <hr>
+</section>
+</section>
 </section>
 <section id="additional-information" class="level1">
 <h1><strong>Additional Information</strong></h1>
@@ -635,13 +1383,43 @@ Automatically include the packages table from _packages.qmd?
 -->
 <hr>
 </section>
+<section id="glossary" class="level2">
+<h2 class="anchored" data-anchor-id="glossary">Glossary</h2>
+<hr>
+<table class="glossary_table caption-top table" data-quarto-postprocess="true">
+<tbody>
+<tr class="odd">
+<td data-quarto-table-cell-role="th"><strong>Term</strong></td>
+<td data-quarto-table-cell-role="th"><strong>Definition</strong></td>
+</tr>
+<tr class="even">
+<td>Term 1</td>
+<td>Definition of Term 1</td>
+</tr>
+<tr class="odd">
+<td>Term2</td>
+<td>Definition of Term 2</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<hr>
+<div id="refs-main" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-knuth84" class="csl-entry" role="listitem">
+Knuth, Donald E. 1984. <span>“Literate Programming.”</span> <em>Comput. J.</em> 27 (2): 97–111. <a href="https://doi.org/10.1093/comjnl/27.2.97">https://doi.org/10.1093/comjnl/27.2.97</a>.
+</div>
+</div>
+</section>
 <section id="session-info" class="level2">
 <h2 class="anchored" data-anchor-id="session-info"><strong>Session Info</strong></h2>
 <hr>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">session_info</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">width =</span> <span class="dv">120</span>)</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>sessioninfo<span class="sc">::</span><span class="fu">session_info</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>─ Session info ───────────────────────────────────────────────────────────────
+<pre><code>─ Session info ───────────────────────────────────────────────────────────────────────────────────────────────────────
  setting  value
  version  R version 4.3.2 (2023-10-31)
  os       Ubuntu 22.04.4 LTS
@@ -651,71 +1429,86 @@ Automatically include the packages table from _packages.qmd?
  collate  en_US.UTF-8
  ctype    en_US.UTF-8
  tz       Etc/UTC
- date     2025-10-21
+ date     2026-12-03
  pandoc   3.1.1 @ /usr/local/bin/ (via rmarkdown)
 
-─ Packages ───────────────────────────────────────────────────────────────────
+─ Packages ───────────────────────────────────────────────────────────────────────────────────────────────────────────
  package     * version date (UTC) lib source
+ askpass       1.2.0   2023-09-03 [1] RSPM (R 4.3.0)
  bit           4.0.5   2022-11-15 [1] RSPM (R 4.3.0)
  bit64         4.0.5   2020-08-30 [1] RSPM (R 4.3.0)
- cachem        1.0.8   2023-05-01 [1] RSPM (R 4.3.0)
+ chromote      0.3.1   2024-08-30 [1] CRAN (R 4.3.2)
  cli           3.6.2   2023-12-11 [1] RSPM (R 4.3.0)
  crayon        1.5.2   2022-09-29 [1] RSPM (R 4.3.0)
- devtools      2.4.5   2022-10-11 [1] RSPM (R 4.3.0)
+ curl          5.2.0   2023-12-08 [1] RSPM (R 4.3.0)
  digest        0.6.34  2024-01-11 [1] RSPM (R 4.3.0)
- ellipsis      0.3.2   2021-04-29 [1] RSPM (R 4.3.0)
- evaluate      1.0.4   2025-06-18 [1] CRAN (R 4.3.2)
+ dplyr         1.1.4   2023-11-17 [1] RSPM (R 4.3.0)
+ evaluate      0.23    2023-11-01 [1] RSPM (R 4.3.0)
  fansi         1.0.6   2023-12-08 [1] RSPM (R 4.3.0)
  fastmap       1.1.1   2023-02-24 [1] RSPM (R 4.3.0)
- fs            1.6.3   2023-07-20 [1] RSPM (R 4.3.0)
+ generics      0.1.3   2022-07-05 [1] RSPM (R 4.3.0)
  glue          1.7.0   2024-01-09 [1] RSPM (R 4.3.0)
  here        * 1.0.1   2020-12-13 [1] CRAN (R 4.3.2)
  hms           1.1.3   2023-03-21 [1] RSPM (R 4.3.0)
  htmltools     0.5.7   2023-11-03 [1] RSPM (R 4.3.0)
  htmlwidgets   1.6.4   2023-12-06 [1] RSPM (R 4.3.0)
- httpuv        1.6.14  2024-01-26 [1] RSPM (R 4.3.0)
+ httr          1.4.7   2023-08-15 [1] RSPM (R 4.3.0)
+ janitor       2.2.0   2023-02-02 [1] RSPM (R 4.3.0)
  jsonlite      1.8.8   2023-12-04 [1] RSPM (R 4.3.0)
- knitr         1.50    2025-03-16 [1] CRAN (R 4.3.2)
+ knitr         1.48    2024-07-07 [1] CRAN (R 4.3.2)
  later         1.3.2   2023-12-06 [1] RSPM (R 4.3.0)
+ lattice       0.21-9  2023-10-01 [2] CRAN (R 4.3.2)
  lifecycle     1.0.4   2023-11-07 [1] RSPM (R 4.3.0)
+ lubridate     1.9.3   2023-09-27 [1] RSPM (R 4.3.0)
  magrittr      2.0.3   2022-03-30 [1] RSPM (R 4.3.0)
- memoise       2.0.1   2021-11-26 [1] RSPM (R 4.3.0)
- mime          0.12    2021-09-28 [1] RSPM (R 4.3.0)
- miniUI        0.1.1.1 2018-05-18 [1] RSPM (R 4.3.0)
+ Matrix        1.6-1.1 2023-09-18 [2] CRAN (R 4.3.2)
+ openssl       2.1.1   2023-09-25 [1] RSPM (R 4.3.0)
+ ottrpal       1.3.0   2024-10-23 [1] Github (jhudsl/ottrpal@2e19782)
  pillar        1.9.0   2023-03-22 [1] RSPM (R 4.3.0)
- pkgbuild      1.4.3   2023-12-10 [1] RSPM (R 4.3.0)
  pkgconfig     2.0.3   2019-09-22 [1] RSPM (R 4.3.0)
- pkgload       1.3.4   2024-01-16 [1] RSPM (R 4.3.0)
- profvis       0.3.8   2023-05-02 [1] RSPM (R 4.3.0)
+ png           0.1-8   2022-11-29 [1] CRAN (R 4.3.2)
+ processx      3.8.3   2023-12-10 [1] RSPM (R 4.3.0)
  promises      1.2.1   2023-08-10 [1] RSPM (R 4.3.0)
- purrr         1.0.2   2023-08-10 [1] RSPM (R 4.3.0)
+ ps            1.7.6   2024-01-18 [1] RSPM (R 4.3.0)
  R6            2.5.1   2021-08-19 [1] RSPM (R 4.3.0)
+ rappdirs      0.3.3   2021-01-31 [1] RSPM (R 4.3.0)
  Rcpp          1.0.12  2024-01-09 [1] RSPM (R 4.3.0)
  readr         2.1.5   2024-01-10 [1] RSPM (R 4.3.0)
- remotes       2.4.2.1 2023-07-18 [1] RSPM (R 4.3.0)
- rlang         1.1.6   2025-04-11 [1] CRAN (R 4.3.2)
+ reticulate    1.39.0  2024-09-05 [1] CRAN (R 4.3.2)
+ rlang         1.1.4   2024-06-04 [1] CRAN (R 4.3.2)
  rmarkdown     2.25    2023-09-18 [1] RSPM (R 4.3.0)
- rprojroot     2.1.0   2025-07-12 [1] CRAN (R 4.3.2)
+ rprojroot     2.0.4   2023-11-05 [1] CRAN (R 4.3.2)
  sessioninfo   1.2.2   2021-12-06 [1] RSPM (R 4.3.0)
- shiny         1.8.0   2023-11-17 [1] RSPM (R 4.3.0)
+ snakecase     0.11.1  2023-08-27 [1] RSPM (R 4.3.0)
  stringi       1.8.3   2023-12-11 [1] RSPM (R 4.3.0)
  stringr       1.5.1   2023-11-14 [1] RSPM (R 4.3.0)
- tibble        3.3.0   2025-06-08 [1] CRAN (R 4.3.2)
+ tibble        3.2.1   2023-03-20 [1] CRAN (R 4.3.2)
  tidyselect    1.2.0   2022-10-10 [1] RSPM (R 4.3.0)
+ timechange    0.3.0   2024-01-18 [1] RSPM (R 4.3.0)
  tzdb          0.4.0   2023-05-12 [1] RSPM (R 4.3.0)
- urlchecker    1.0.1   2021-11-30 [1] RSPM (R 4.3.0)
- usethis       2.2.3   2024-02-19 [1] RSPM (R 4.3.0)
  utf8          1.2.4   2023-10-22 [1] RSPM (R 4.3.0)
  vctrs         0.6.5   2023-12-01 [1] RSPM (R 4.3.0)
  vroom         1.6.5   2023-12-05 [1] RSPM (R 4.3.0)
- xfun          0.52    2025-04-02 [1] CRAN (R 4.3.2)
- xtable        1.8-4   2019-04-21 [1] RSPM (R 4.3.0)
- yaml          2.3.10  2024-07-26 [1] CRAN (R 4.3.2)
+ webshot2      0.1.1   2023-08-11 [1] CRAN (R 4.3.2)
+ websocket     1.4.2   2024-07-22 [1] CRAN (R 4.3.2)
+ xfun          0.48    2024-10-03 [1] CRAN (R 4.3.2)
+ xml2          1.3.6   2023-12-04 [1] RSPM (R 4.3.0)
+ yaml        * 2.3.8   2023-12-11 [1] RSPM (R 4.3.0)
 
  [1] /usr/local/lib/R/site-library
  [2] /usr/local/lib/R/library
 
-──────────────────────────────────────────────────────────────────────────────</code></pre>
+─ Python configuration ───────────────────────────────────────────────────────────────────────────────────────────────
+ python:         /usr/bin/python3
+ libpython:      /usr/lib/python3.10/config-3.10-x86_64-linux-gnu/libpython3.10.so
+ pythonhome:     //usr://usr
+ version:        3.10.12 (main, Sep 11 2024, 15:47:36) [GCC 11.4.0]
+ numpy:          /usr/local/lib/python3.10/dist-packages/numpy
+ numpy_version:  2.0.1
+ 
+ NOTE: Python version was forced by PATH
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────</code></pre>
 </div>
 </div>
 </section>
@@ -725,305 +1518,257 @@ Automatically include the packages table from _packages.qmd?
 <!--
 Fill in any Acknowledgments using an example from a previous case study if needed: https://www.opencasestudies.org/ocs-bp-co2-emissions/#Acknowledgments
 -->
-<!--
-Funding info should be included here
--->
+<p>We would also like to acknowledge the National Institute of General Medical Sciences for funding this work (1R25GM160622).</p>
+<p>Icons are from <a href="https://www.iconpacks.net/">iconpacks</a>.</p>
 
-
-<!-- -->
 
 </section>
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section></div></main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
-  window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
-    const isCodeAnnotation = (el) => {
-      for (const clz of el.classList) {
-        if (clz.startsWith('code-annotation-')) {                     
-          return true;
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></div></div></section></div></main> <!-- /main -->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll("img[alt]").forEach(function(img) {
+        if (!img.hasAttribute("title") && img.alt.trim() !== "") {
+            img.setAttribute("title", img.alt);
         }
-      }
-      return false;
-    }
-    const onCopySuccess = function(e) {
-      // button target
-      const button = e.trigger;
-      // don't keep focus
-      button.blur();
-      // flash "checked"
-      button.classList.add('code-copy-button-checked');
-      var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
-      let tooltip;
-      if (window.bootstrap) {
-        button.setAttribute("data-bs-toggle", "tooltip");
-        button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
-        tooltip = new bootstrap.Tooltip(button, 
-          { trigger: "manual", 
-            customClass: "code-copy-button-tooltip",
-            offset: [0, -8]});
-        tooltip.show();    
-      }
-      setTimeout(function() {
-        if (tooltip) {
-          tooltip.hide();
-          button.removeAttribute("data-bs-title");
-          button.removeAttribute("data-bs-toggle");
-          button.removeAttribute("data-bs-placement");
-        }
-        button.setAttribute("title", currentTitle);
-        button.classList.remove('code-copy-button-checked');
-      }, 1000);
-      // clear code selection
-      e.clearSelection();
-    }
-    const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
-        }
-        return codeEl.innerText;
-    }
-    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
-      text: getTextToCopy
     });
-    clipboard.on('success', onCopySuccess);
-    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
-      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
-        text: getTextToCopy,
-        container: window.document.getElementById('quarto-embedded-source-code-modal')
-      });
-      clipboardModal.on('success', onCopySuccess);
+});
+</script> 
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
     }
-    const viewSource = window.document.getElementById('quarto-view-source') ||
-                       window.document.getElementById('quarto-code-tools-source');
-    if (viewSource) {
-      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
-      viewSource.addEventListener("click", function(e) {
-        if (sourceUrl) {
-          // rstudio viewer pane
-          if (/\bcapabilities=\b/.test(window.location)) {
-            window.open(sourceUrl);
-          } else {
-            window.location.href = sourceUrl;
-          }
-        } else {
-          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
-          modal.show();
-        }
-        return false;
-      });
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
     }
-    function toggleCodeHandler(show) {
-      return function(e) {
-        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
-        for (let i=0; i<detailsSrc.length; i++) {
-          const details = detailsSrc[i].parentElement;
-          if (show) {
-            details.open = true;
-          } else {
-            details.removeAttribute("open");
-          }
-        }
-        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
-        const fromCls = show ? "hidden" : "unhidden";
-        const toCls = show ? "unhidden" : "hidden";
-        for (let i=0; i<cellCodeDivs.length; i++) {
-          const codeDiv = cellCodeDivs[i];
-          if (codeDiv.classList.contains(fromCls)) {
-            codeDiv.classList.remove(fromCls);
-            codeDiv.classList.add(toCls);
-          } 
-        }
-        return false;
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
       }
     }
-    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
-    if (hideAllCode) {
-      hideAllCode.addEventListener("click", toggleCodeHandler(false));
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
     }
-    const showAllCode = window.document.getElementById("quarto-show-all-code");
-    if (showAllCode) {
-      showAllCode.addEventListener("click", toggleCodeHandler(true));
-    }
-      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
-      var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
-      var isInternal = (href) => {
-          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
       }
-      // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
-      for (var i=0; i<links.length; i++) {
-        const link = links[i];
-        if (!isInternal(link.href)) {
-          // undo the damage that might have been done by quarto-nav.js in the case of
-          // links that we want to consider external
-          if (link.dataset.originalHref !== undefined) {
-            link.href = link.dataset.originalHref;
-          }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
       }
-    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
-      const config = {
-        allowHTML: true,
-        maxWidth: 500,
-        delay: 100,
-        arrow: false,
-        appendTo: function(el) {
-            return el.parentElement;
-        },
-        interactive: true,
-        interactiveBorder: 10,
-        theme: 'quarto',
-        placement: 'bottom-start',
-      };
-      if (contentFn) {
-        config.content = contentFn;
-      }
-      if (onTriggerFn) {
-        config.onTrigger = onTriggerFn;
-      }
-      if (onUntriggerFn) {
-        config.onUntrigger = onUntriggerFn;
-      }
-      window.tippy(el, config); 
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
-    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
-    for (var i=0; i<noterefs.length; i++) {
-      const ref = noterefs[i];
-      tippyHover(ref, function() {
-        // use id or data attribute instead here
-        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
-        try { href = new URL(href).hash; } catch {}
-        const id = href.replace(/^#\/?/, "");
-        const note = window.document.getElementById(id);
-        if (note) {
-          return note.innerHTML;
-        } else {
-          return "";
-        }
-      });
-    }
-    const xrefs = window.document.querySelectorAll('a.quarto-xref');
-    const processXRef = (id, note) => {
-      // Strip column container classes
-      const stripColumnClz = (el) => {
-        el.classList.remove("page-full", "page-columns");
-        if (el.children) {
-          for (const child of el.children) {
-            stripColumnClz(child);
-          }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
         }
       }
-      stripColumnClz(note)
-      if (id === null || id.startsWith('sec-')) {
-        // Special case sections, only their first couple elements
-        const container = document.createElement("div");
-        if (note.children && note.children.length > 2) {
-          container.appendChild(note.children[0].cloneNode(true));
-          for (let i = 1; i < note.children.length; i++) {
-            const child = note.children[i];
-            if (child.tagName === "P" && child.innerText === "") {
-              continue;
-            } else {
-              container.appendChild(child.cloneNode(true));
-              break;
-            }
-          }
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(container);
-          }
-          return container.innerHTML
-        } else {
-          if (window.Quarto?.typesetMath) {
-            window.Quarto.typesetMath(note);
-          }
-          return note.innerHTML;
-        }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
       } else {
-        // Remove any anchor links if they are present
-        const anchorLink = note.querySelector('a.anchorjs-link');
-        if (anchorLink) {
-          anchorLink.remove();
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
         }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
         if (window.Quarto?.typesetMath) {
           window.Quarto.typesetMath(note);
         }
-        if (note.classList.contains("callout")) {
-          return note.outerHTML;
-        } else {
-          return note.innerHTML;
-        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
       }
     }
-    for (var i=0; i<xrefs.length; i++) {
-      const xref = xrefs[i];
-      tippyHover(xref, undefined, function(instance) {
-        instance.disable();
-        let url = xref.getAttribute('href');
-        let hash = undefined; 
-        if (url.startsWith('#')) {
-          hash = url;
-        } else {
-          try { hash = new URL(url).hash; } catch {}
-        }
-        if (hash) {
-          const id = hash.replace(/^#\/?/, "");
-          const note = window.document.getElementById(id);
-          if (note !== null) {
-            try {
-              const html = processXRef(id, note.cloneNode(true));
-              instance.setContent(html);
-            } finally {
-              instance.enable();
-              instance.show();
-            }
-          } else {
-            // See if we can fetch this
-            fetch(url.split('#')[0])
-            .then(res => res.text())
-            .then(html => {
-              const parser = new DOMParser();
-              const htmlDoc = parser.parseFromString(html, "text/html");
-              const note = htmlDoc.getElementById(id);
-              if (note !== null) {
-                const html = processXRef(id, note);
-                instance.setContent(html);
-              } 
-            }).finally(() => {
-              instance.enable();
-              instance.show();
-            });
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
           }
         } else {
-          // See if we can fetch a full url (with no hash to target)
-          // This is a special case and we should probably do some content thinning / targeting
-          fetch(url)
+          // See if we can fetch this
+          fetch(url.split('#')[0])
           .then(res => res.text())
           .then(html => {
             const parser = new DOMParser();
             const htmlDoc = parser.parseFromString(html, "text/html");
-            const note = htmlDoc.querySelector('main.content');
+            const note = htmlDoc.getElementById(id);
             if (note !== null) {
-              // This should only happen for chapter cross references
-              // (since there is no id in the URL)
-              // remove the first header
-              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
-                note.children[0].remove();
-              }
-              const html = processXRef(null, note);
+              const html = processXRef(id, note);
               instance.setContent(html);
             } 
           }).finally(() => {
@@ -1031,246 +1776,185 @@ Funding info should be included here
             instance.show();
           });
         }
-      }, function(instance) {
-      });
-    }
-        let selectedAnnoteEl;
-        const selectorForAnnotation = ( cell, annotation) => {
-          let cellAttr = 'data-code-cell="' + cell + '"';
-          let lineAttr = 'data-code-annotation="' +  annotation + '"';
-          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
-          return selector;
-        }
-        const selectCodeLines = (annoteEl) => {
-          const doc = window.document;
-          const targetCell = annoteEl.getAttribute("data-target-cell");
-          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
-          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
-          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
-          const lineIds = lines.map((line) => {
-            return targetCell + "-" + line;
-          })
-          let top = null;
-          let height = null;
-          let parent = null;
-          if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
-            }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
-            }
-            selectedAnnoteEl = annoteEl;
-          }
-        };
-        const unselectCodeLines = () => {
-          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
-          elementsIds.forEach((elId) => {
-            const div = window.document.getElementById(elId);
-            if (div) {
-              div.remove();
-            }
-          });
-          selectedAnnoteEl = undefined;
-        };
-          // Handle positioning of the toggle
-      window.addEventListener(
-        "resize",
-        throttle(() => {
-          elRect = undefined;
-          if (selectedAnnoteEl) {
-            selectCodeLines(selectedAnnoteEl);
-          }
-        }, 10)
-      );
-      function throttle(fn, ms) {
-      let throttle = false;
-      let timer;
-        return (...args) => {
-          if(!throttle) { // first call gets through
-              fn.apply(this, args);
-              throttle = true;
-          } else { // all the others get throttled
-              if(timer) clearTimeout(timer); // cancel #2
-              timer = setTimeout(() => {
-                fn.apply(this, args);
-                timer = throttle = false;
-              }, ms);
-          }
-        };
-      }
-        // Attach click handler to the DT
-        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
-        for (const annoteDlNode of annoteDls) {
-          annoteDlNode.addEventListener('click', (event) => {
-            const clickedEl = event.target;
-            if (clickedEl !== selectedAnnoteEl) {
-              unselectCodeLines();
-              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
-              if (activeEl) {
-                activeEl.classList.remove('code-annotation-active');
-              }
-              selectCodeLines(clickedEl);
-              clickedEl.classList.add('code-annotation-active');
-            } else {
-              // Unselect the line
-              unselectCodeLines();
-              clickedEl.classList.remove('code-annotation-active');
-            }
-          });
-        }
-    const findCites = (el) => {
-      const parentEl = el.parentElement;
-      if (parentEl) {
-        const cites = parentEl.dataset.cites;
-        if (cites) {
-          return {
-            el,
-            cites: cites.split(' ')
-          };
-        } else {
-          return findCites(el.parentElement)
-        }
       } else {
-        return undefined;
-      }
-    };
-    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
-    for (var i=0; i<bibliorefs.length; i++) {
-      const ref = bibliorefs[i];
-      const citeInfo = findCites(ref);
-      if (citeInfo) {
-        tippyHover(citeInfo.el, function() {
-          var popup = window.document.createElement('div');
-          citeInfo.cites.forEach(function(cite) {
-            var citeDiv = window.document.createElement('div');
-            citeDiv.classList.add('hanging-indent');
-            citeDiv.classList.add('csl-entry');
-            var biblioDiv = window.document.getElementById('ref-' + cite);
-            if (biblioDiv) {
-              citeDiv.innerHTML = biblioDiv.innerHTML;
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
             }
-            popup.appendChild(citeDiv);
-          });
-          return popup.innerHTML;
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
         });
       }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
     }
-  });
-  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="sourceCode" id="cb15" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "**Biomedical Open Case Studies: {Title}**"</span></span>
-<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="an">include-sections:</span></span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a><span class="co">  stat-los: false</span></span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="co">  data-import: true</span></span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="co">  data-exploration: false</span></span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a><span class="co">  data-wrangling: true</span></span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a><span class="co">  data-viz: true</span></span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a><span class="co">  data-analysis: true</span></span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!--</span></span>
-<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a><span class="co">  Update the various qmd documents below with each component of a Bio-OCS case study.</span></span>
-<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a><span class="co">  Besides filling in the title in the header of this document, no other changes should be necessary within this file.</span></span>
-<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a><span class="co">  You may chose to remove the data exploration step if it's not necessary.</span></span>
-<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a><span class="co">--&gt;</span></span>
-<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>{{&lt; include _main_image.qmd &gt;}}</span>
-<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>{{&lt; include _ocs_frontmatter.qmd &gt;}}</span>
-<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>{{&lt; include _cite.qmd &gt;}}</span>
-<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a>{{&lt; include _motivation.qmd &gt;}}</span>
-<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>{{&lt; include _main_question.qmd &gt;}}</span>
-<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a>{{&lt; include _los.qmd &gt;}}</span>
-<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a>{{&lt; include _packages.qmd &gt;}}</span>
-<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>{{&lt; include _context.qmd &gt;}}</span>
-<span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>{{&lt; include _data_description.qmd &gt;}}</span>
-<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-36"><a href="#cb15-36" aria-hidden="true" tabindex="-1"></a>{{&lt; include _limitations.qmd &gt;}}</span>
-<span id="cb15-37"><a href="#cb15-37" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-38"><a href="#cb15-38" aria-hidden="true" tabindex="-1"></a>{{&lt; include _bioethics.qmd &gt;}}</span>
-<span id="cb15-39"><a href="#cb15-39" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-40"><a href="#cb15-40" aria-hidden="true" tabindex="-1"></a>::: {.content-hidden unless-meta="include-sections.data-import"}</span>
-<span id="cb15-41"><a href="#cb15-41" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-42"><a href="#cb15-42" aria-hidden="true" tabindex="-1"></a>{{&lt; include _data_import.qmd &gt;}}</span>
-<span id="cb15-43"><a href="#cb15-43" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-44"><a href="#cb15-44" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb15-45"><a href="#cb15-45" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-46"><a href="#cb15-46" aria-hidden="true" tabindex="-1"></a>::: {.content-hidden unless-meta="include-sections.data-exploration"}</span>
-<span id="cb15-47"><a href="#cb15-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-48"><a href="#cb15-48" aria-hidden="true" tabindex="-1"></a>{{&lt; include _data_exploration.qmd &gt;}}</span>
-<span id="cb15-49"><a href="#cb15-49" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-50"><a href="#cb15-50" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb15-51"><a href="#cb15-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-52"><a href="#cb15-52" aria-hidden="true" tabindex="-1"></a>::: {.content-hidden unless-meta="include-sections.data-wrangling"}</span>
-<span id="cb15-53"><a href="#cb15-53" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-54"><a href="#cb15-54" aria-hidden="true" tabindex="-1"></a>{{&lt; include _data_wrangling.qmd &gt;}}</span>
-<span id="cb15-55"><a href="#cb15-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-56"><a href="#cb15-56" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb15-57"><a href="#cb15-57" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-58"><a href="#cb15-58" aria-hidden="true" tabindex="-1"></a>::: {.content-hidden unless-meta="include-sections.data-viz"}</span>
-<span id="cb15-59"><a href="#cb15-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-60"><a href="#cb15-60" aria-hidden="true" tabindex="-1"></a>{{&lt; include _data_visualization.qmd &gt;}}</span>
-<span id="cb15-61"><a href="#cb15-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-62"><a href="#cb15-62" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb15-63"><a href="#cb15-63" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-64"><a href="#cb15-64" aria-hidden="true" tabindex="-1"></a>::: {.content-hidden unless-meta="include-sections.data-analysis"}</span>
-<span id="cb15-65"><a href="#cb15-65" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-66"><a href="#cb15-66" aria-hidden="true" tabindex="-1"></a>{{&lt; include _data_analysis.qmd &gt;}}</span>
-<span id="cb15-67"><a href="#cb15-67" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-68"><a href="#cb15-68" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb15-69"><a href="#cb15-69" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-70"><a href="#cb15-70" aria-hidden="true" tabindex="-1"></a>{{&lt; include _summary.qmd &gt;}}</span>
-<span id="cb15-71"><a href="#cb15-71" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-72"><a href="#cb15-72" aria-hidden="true" tabindex="-1"></a>{{&lt; include _suggested_hw.qmd &gt;}}</span>
-<span id="cb15-73"><a href="#cb15-73" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-74"><a href="#cb15-74" aria-hidden="true" tabindex="-1"></a>{{&lt; include _additional_info.qmd &gt;}}</span>
-<span id="cb15-75"><a href="#cb15-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-76"><a href="#cb15-76" aria-hidden="true" tabindex="-1"></a><span class="fu">## **Session Info**</span></span>
-<span id="cb15-77"><a href="#cb15-77" aria-hidden="true" tabindex="-1"></a>***</span>
-<span id="cb15-78"><a href="#cb15-78" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-81"><a href="#cb15-81" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb15-82"><a href="#cb15-82" aria-hidden="true" tabindex="-1"></a>devtools<span class="sc">::</span><span class="fu">session_info</span>()</span>
-<span id="cb15-83"><a href="#cb15-83" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb15-84"><a href="#cb15-84" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb15-85"><a href="#cb15-85" aria-hidden="true" tabindex="-1"></a>{{&lt; include _acknowledgements.qmd &gt;}}</span>
-</code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
-</div></div></div></div></div>
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
@@ -1278,12 +1962,12 @@ Funding info should be included here
 <p>This book was built with <a href="https://quarto.org/" style="color: #0000FF;">Quarto</a> using <a href="https://github.com/opencasestudies/ocs-template-quarto" style="color: #0000FF;">OTTR</a>.</p>
 </div>   
     <div class="nav-footer-center">
-<p>All illustrations <a href="https://creativecommons.org/licenses/by/4.0/" style="color: #0000FF;">CC BY 4.0. </a> <br> All other materials <a href="https://creativecommons.org/licenses/by/4.0/" style="color: #0000FF;"> CC BY 4.0 </a> unless noted otherwise.</p>
+<p>All illustrations <a href="https://creativecommons.org/licenses/by-nc/4.0/us/" style="color: #0000FF;">CC BY-NC 4.0. </a> <br> All other materials <a href="https://creativecommons.org/licenses/by-nc/4.0/us/" style="color: #0000FF;"> CC BY-NC 4.0 </a> unless noted otherwise.</p>
 </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/opencasestudies/">
+    <a class="nav-link" href="https://github.com/opencasestudies/ocs-template-quarto">
       <i class="bi bi-github" role="img">
 </i> 
     </a>
@@ -1292,6 +1976,38 @@ Funding info should be included here
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"selector":".lightbox","loop":false,"closeEffect":"zoom","descPosition":"bottom","openEffect":"zoom"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

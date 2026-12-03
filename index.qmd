@@ -1,53 +1,55 @@
 ---
-title: "**Biomedical Open Case Studies: Title**"
+title: "**Biomedical Open Case Studies: {Fill In Title}**"
+lightbox: true
+bibliography: 
+  main: resources/references.bib
+  motivational: resources/motivational_refs.bib
 include-sections:
   stat-los: false
+  lo-map: true
   data-import: true
   data-exploration: false
   data-wrangling: true
   data-viz: true
   data-analysis: true
+  main-q-table: true
 params:
   wordcount: |
-    {{< words-body >}}
+    {{< time-estimate >}}
 ---
 
 <!--
+  Update above to exclude optional or new sections by changing from true to false.
   Update the various qmd documents below with each component of a Bio-OCS case study.
   Besides filling in the title in the header of this document, no other changes should be necessary within this file.
-  You may chose to remove the data exploration step if it's not necessary.
+  Use the `include-sections` within the header to toggle section inclusion/exclusion as needed.
+  For documentation on quarto syntax possibilities, use https://quarto.org/docs/authoring/markdown-basics.html.
+  Examples in the documentation range from including images and videos to including margin notes, annotating code, and linking within a document.
 -->
+
+<!-- 
+The following css code enables the tabset sections to have light yellow by default and white if we use .white when we initiate it. The disclaimer tabset section in the frontmatter shows how to change the background to white. Note that this needs to be done here in the index qmd files, not the css file, as quarto overrides it otherwise. So please do not remove the css code below. 
+-->
+
+```{css, echo = FALSE}
+.panel-tabset .tab-content{
+  background-color: lightyellow;
+```
+
+```{css, echo = FALSE}
+.panel-tabset.white .tab-content{
+  background-color: white;
+```
 
 {{< include _main_image.qmd >}}
 
 {{< include _ocs_frontmatter.qmd >}}
 
-<details><summary>Estimated **reading time** and this material's **readability score**</summary>
+<details><summary>Estimated **reading time**</summary>
 
-{{< words-body >}}
-
-```{r, echo = FALSE, warning = FALSE}
-library(stringr)
-wordcount <- params$wordcount
-wordcount_for_estimate <- wordcount
-print(typeof(wordcount))
-print(class(wordcount))
-print(wordcount)
-print(as.integer(trimws(wordcount)))
-print(as.integer(str_replace_all(wordcount, "\\s", "")))
-
-estimate <- round(as.integer(wordcount) / 200, 0)
-
-```
-
-**Reading Time: ** `{r} estimate ` minutes
+**Estimated Reading Time: ** {{< time-estimate >}} minutes
 
 The total reading time for this case study is calculated by finding a word count using a [quarto extension](https://github.com/andrewheiss/quarto-wordcount) and estimating time based on an average adult reading speed of 200 words per minute.
-
-***
-
-**Readability Score: **
-
 
 ***
 
@@ -57,11 +59,17 @@ The total reading time for this case study is calculated by finding a word count
 
 {{< include _motivation.qmd >}}
 
+{{< include _motivational_refs.qmd >}}
+
 {{< include _main_question.qmd >}}
 
 {{< include _los.qmd >}}
 
-{{< include _packages.qmd >}}
+::: {.content-hidden unless-meta="include-sections.lo-map"}
+
+{{< include _lo_map.qmd >}}
+
+:::
 
 {{< include _context.qmd >}}
 
@@ -70,6 +78,8 @@ The total reading time for this case study is calculated by finding a word count
 {{< include _limitations.qmd >}}
 
 {{< include _bioethics.qmd >}}
+
+{{< include _packages.qmd >}}
 
 ::: {.content-hidden unless-meta="include-sections.data-import"}
 
@@ -103,15 +113,26 @@ The total reading time for this case study is calculated by finding a word count
 
 {{< include _summary.qmd >}}
 
+::: {.content-hidden unless-meta="include-sections.main-q-table"}
+
+{{< include _main_qs_answers_table.qmd >}}
+
+:::
+
 {{< include _suggested_hw.qmd >}}
 
 {{< include _additional_info.qmd >}}
+
+{{< include _glossary_table.qmd >}}
+
+{{< include _bibliography.qmd >}}
 
 ## **Session Info**
 ***
 
 ```{r}
-devtools::session_info()
+options(width = 120)
+sessioninfo::session_info()
 ```
 
 {{< include _acknowledgements.qmd >}}
