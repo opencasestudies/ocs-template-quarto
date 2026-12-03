@@ -22,4 +22,15 @@ construct a plot here that summarizes the conclusions found in the data, if appl
 (connecting to a main question if possible)
 -->
 
+## **Decision Point Map**
+***
+
+<!--
+Replace the Google slide below with a slide for your decision point map. Link the decision points in your decision point map to decision point boxes throughout the case study (see the data import section for an example of a decision point box with a anchor to link to). This example is based on the version control decision point map, also see [this example](https://docs.google.com/presentation/d/1VvmzKWBNHWQZW7XkDh1X43Zjhf7eEBMGYr3ac_80sCA/edit?slide=id.p#slide=id.p) from the containers case study with a different format.
+-->
+
+```{r, fig.alt="Example decision point map", echo = FALSE, fig.align = "center"}
+ottrpal::include_slide("https://docs.google.com/presentation/d/1dVlbb-CMqwnDu76bsForw-inZUpXmmNRyHz3s-yZSJ0/edit?slide=id.h78b65dd2408cc894_0_0#slide=id.h78b65dd2408cc894_0_0")
+```
+
 ***
