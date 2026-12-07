@@ -953,12 +953,14 @@ to allow users to stop and pick up where they left off:
 </div>
 </div>
 </div>
+<p><span id="decision-point1"></span></p>
 <details class="decision-point expandable-box">
 <summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
 <div class="expandable-box-content">
 <p>Include decision point content here…</p>
 </div>
 </details>
+<p><span id="decision-point2"></span></p>
 <details class="decision-point expandable-box" open="">
 <summary><img src="assets/box_images/path.png" class="expandable-box-icon"> Decision Point</summary>
 <div class="expandable-box-content">
@@ -1976,7 +1978,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
     </div>
   </div>
 </footer>
-<script>var lightboxQuarto = GLightbox({"selector":".lightbox","openEffect":"zoom","closeEffect":"zoom","descPosition":"bottom","loop":false});
+<script>var lightboxQuarto = GLightbox({"openEffect":"zoom","loop":false,"descPosition":"bottom","closeEffect":"zoom","selector":".lightbox"});
 (function() {
   let previousOnload = window.onload;
   window.onload = () => {
