@@ -56,13 +56,17 @@ pm.to_hdf("data/imported/pm_data_imported.h5", key='pm', format='table')
 
 :::
 
-:::{.decision-point #decision-point1}
+[]{#decision-point1}
+
+:::{.decision-point}
 
 Include decision point content here...
 
 :::
 
-:::{.decision-point .open #decision-point2}
+[]{#decision-point2}
+
+:::{.decision-point .open}
 
 Include decision point content here that is open by default...
 
