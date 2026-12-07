@@ -47,13 +47,14 @@ The following css code enables the tabset sections to have light yellow by defau
 
 \
 
-<details><summary>Estimated **reading time**</summary>
 
-**Estimated Reading Time: ** {{< time-estimate >}} minutes
+**Estimated Reading Time: ** {{< time-estimate >}} minutes (Allow additional time to follow along and perform the activities.)
 
-The total reading time for this case study is calculated by finding a word count using a [quarto extension](https://github.com/andrewheiss/quarto-wordcount) and estimating time based on an average adult reading speed of 200 words per minute.
+<details><summary>**How is this calculated?**</summary>
 
-Allow additional time to follow along and perform the activities yourself.
+The total reading time is based on an average adult reading speed of 200 words per minute, the word count is determined using a [quarto word count extension](https://github.com/andrewheiss/quarto-wordcount).
+
+
 
 </details>
 
