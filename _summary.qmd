@@ -30,7 +30,7 @@ Use google slides to make a decision point map (use a separate google slide deck
 -->
 
 ```{=html}
-  <iframe src="img/template-decision-map.pdf#navpanes=0" width="100%" style="border: none;"></iframe>
+  <iframe src="https://cdn.jsdelivr.net/gh/opencasestudies/ocs-template-quarto@decision_map/img/template-decision-map.pdf#navpanes=0" width="100%" style="border: none;"></iframe>
 ```
 
 ***
