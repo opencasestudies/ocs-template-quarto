@@ -116,6 +116,8 @@ For the overall content of the Open Case Study, each portion of the case study i
     * The AI disclaimer cannot be used within `<details>` click-to-expand boxes, if you need to put an AI box within a click-to-expand box, use `:::{.ai-considerations .no-disclaimer}` to suppress the disclaimer
   * Provides an example of a custom expandable reproducibility consideration box
 * [ ] _summary.qmd
+  * Includes the main plot again with a summary of the case study
+  * Provides a decision point map that summarizes decisions made throughout the case study (and links to decision point boxes)
 * [ ] _suggested_hw.qmd
 * [ ] _additional_info.qmd
 * [ ] _acknowledgements.qmd
@@ -288,6 +290,7 @@ Package    | Use
 
 - [ ] Provide brief summary of case study here. 
 - [ ] Mention the summary plot here. 
+- [ ] Mention decision point map here.
 
 ### Continued Learning
 
