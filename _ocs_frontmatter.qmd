@@ -1,3 +1,9 @@
+---
+params:
+  wordcount: |
+    {{< time-estimate >}}
+---
+
 <!--
 The disclaimer block, license block, and funding info generally will not need updated
 
@@ -132,6 +138,14 @@ Add a list of prerequisites here.
 ::: {style="border: 4px solid black; padding: 1em;"}
 
 The purpose of this collection of case studies is to provide experiential guides that demonstrate the process and decision-making involved in working with real data (or use of a data science best practice). 
+
+**Estimated Reading Time: ** {{< time-estimate >}} minutes (Allow additional time to follow along and perform the activities.)
+
+<details><summary>**How is this calculated?**</summary>
+
+The total reading time is based on an average adult reading speed of 200 words per minute. The word count is determined using a [quarto word count extension](https://github.com/andrewheiss/quarto-wordcount).
+
+</details>
 
 This case study is modular, which means that you can work through the full case study, or choose sections that focus on the desired skills that you would like to learn and practice. The [learning objective map](add link to objective map here!) can be used to determine which sections of the case study correspond with each learning objective. 
 
