@@ -52,7 +52,7 @@ The following css code enables the tabset sections to have light yellow by defau
 
 <details><summary>**How is this calculated?**</summary>
 
-The total reading time is based on an average adult reading speed of 200 words per minute, the word count is determined using a [quarto word count extension](https://github.com/andrewheiss/quarto-wordcount).
+The total reading time is based on an average adult reading speed of 200 words per minute. The word count is determined using a [quarto word count extension](https://github.com/andrewheiss/quarto-wordcount).
 
 
 
