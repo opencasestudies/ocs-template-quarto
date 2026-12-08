@@ -7,6 +7,11 @@ group:
       - source: assets/
         dest: assets/
         deleteOrphaned: true
+      - source: extensions/
+        dest: extensions/
+        deleteOrphaned: true
+      - source: resources/motivational_refs.bib
+        dest: resources/motivational_refs.bib
       - source: .github/workflows/delete-preview.yml
         dest: .github/workflows/delete-preview.yml
       - source: .github/workflows/render-all.yml
@@ -21,16 +26,41 @@ group:
         dest: config_automation.yml
       - source: _brand.yml
         dest: _brand.yml
+      - source: _quarto.yml
+        dest: _quarto.yml
       - source: styles.css
         dest: styles.css
+      - source: _main_image.qmd
+        dest: _main_image.qmd
+      - source: _bibliography.qmd
+        dest: _bibliographay.qmd
+      - source: _motivational_refs.qmd
+        dest: _motivational_refs.qmd
+      - source: _summary.qmd
+        dest: _summary.qmd
+      - source: _packages.qmd
+        dest: _packages.qmd
+      - source: _ocs_frontmatter.qmd
+        dest: _ocs_frontmatter.qmd
+      - source: _cite.qmd
+        dest: _cite.qmd
+      - source: index.qmd
+        dest: index.qmd
+      - source: README.md
+        dest: README.md
+      - source: LICENSE
+        dest: LICENSE
+
   # Repositories to receive changes
     repos: |
       opencasestudies/ocs-bio-single-cell
       opencasestudies/ocs-bio-ai-deep-learning
       opencasestudies/ocs-bio-spatial-transcriptomics
       opencasestudies/ocs-bio-latent-variable
+      opencasestudies/ocs-bio-latent-variable_full
       opencasestudies/ocs-bio-temporal
-      opencasestudies/ocs-bio-biocontainers
+      opencasestudies/ocs-bio-containers
       opencasestudies/ocs-bio-version-control
       opencasestudies/ocs-bio-big-data
+      
 ###ADD NEW REPO HERE following the format above#
