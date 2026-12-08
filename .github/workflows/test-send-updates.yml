@@ -9,6 +9,10 @@ on:
         description: 'What repo to test on e.g. ottrproject/OTTR_Template_Test'
         required: true
         default: 'ottrproject/OTTR_Template_Test'
+      prtag:
+        description: 'Tag to use?'
+        required: true
+        default: 'null'
 
 jobs:
   test-sync:
