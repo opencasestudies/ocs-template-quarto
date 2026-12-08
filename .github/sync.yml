@@ -7,8 +7,8 @@ group:
       - source: assets/
         dest: assets/
         deleteOrphaned: true
-      - source: extensions/
-        dest: extensions/
+      - source: _extensions/
+        dest: _extensions/
         deleteOrphaned: true
       - source: resources/motivational_refs.bib
         dest: resources/motivational_refs.bib
