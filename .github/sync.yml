@@ -4,12 +4,22 @@
 
 group:
   - files:
-      - source: assets/
-        dest: assets/
-        deleteOrphaned: true
+      - source: assets/box_images/path.png
+        dest: assets/box_images/path.png
+      - source: assets/box_images/thumbs_up.png
+        dest: assets/box_images/thumbs_up.png
+      - source: assets/box_images/wrench.png
+        dest: assets/box_images/wrench.png
+      - source: assets/ai-disclaimer-sync.js
+        dest: assets/ai-disclaimer-sync.js
+      - source: assets/auto-add-ai-disclaimer.lua
+        dest: assets/auto-add-ai-disclaimer.lua
+      - source: assets/expandable-boxes.lua
+        dest: assets/expandable-boxes.lua
+      - source: assets/img-hovertext.html
+        dest: assets/img-hovertext.html 
       - source: _extensions/
         dest: _extensions/
-        deleteOrphaned: true
       - source: resources/motivational_refs.bib
         dest: resources/motivational_refs.bib
       - source: .github/workflows/delete-preview.yml
