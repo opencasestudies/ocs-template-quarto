@@ -42,3 +42,4 @@ jobs:
           GH_PAT: ${{ secrets.GH_PAT }}
           COMMIT_BODY: "test-run"
           CONFIG_PATH: .github/test-sync.yml
+          OVERWRITE_EXISTING_PR: false
