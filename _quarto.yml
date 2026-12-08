@@ -39,7 +39,7 @@ format:
   html:
     filters:
       - at: pre-quarto
-        path: multibib
+        path: _extensions/pandoc-ext/multibib/multibib.lua
       - at: pre-quarto
         path: _extensions/andrewheiss/wordcount/wordcount.lua
     code-copy: true
