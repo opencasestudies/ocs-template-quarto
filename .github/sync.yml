@@ -22,8 +22,6 @@ group:
         dest: .github/workflows/check-url.yml
       - source: .github/workflows/docker-test.yml
         dest: .github/workflows/docker-test.yml
-      - source: config_automation.yml
-        dest: config_automation.yml
       - source: _brand.yml
         dest: _brand.yml
       - source: _quarto.yml
