@@ -5,10 +5,10 @@ bibliography:
   main: resources/references.bib
   motivational: resources/motivational_refs.bib
 include-sections:
-  stat-los: false
+  stat-los: true
   lo-map: true
   data-import: true
-  data-exploration: false
+  data-exploration: true
   data-wrangling: true
   data-viz: true
   data-analysis: true
