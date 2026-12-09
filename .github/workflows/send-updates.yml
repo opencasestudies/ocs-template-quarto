@@ -12,6 +12,10 @@ on:
         description: 'Tag to use?'
         required: true
         default: 'null'
+      overwrite:
+        description: 'Overwrite PR true or false'
+        required: true
+        default: 'false'
 
 jobs:
   sync:
@@ -43,3 +47,4 @@ jobs:
         with:
           GH_PAT: ${{ secrets.GH_PAT }}
           COMMIT_BODY: release-${{ steps.get_tag.outputs.version }}
+          OVERWRITE_EXISTING_PR: ${{ github.event.inputs.overwrite }}
