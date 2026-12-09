@@ -11,6 +11,7 @@ glossary_table <- function(path = "glossary.yml") {
 
   g <- yaml::read_yaml(path)
   g_sorted <- g[order(names(g))]
+  g_sorted <- g_sorted[names(g_sorted) != "Term 1"]
 
   out <- c(
     "<table class='glossary_table'>",
